@@ -3,12 +3,113 @@ title: "Changelog"
 description: "Product updates and announcements for MemoryPlugin"
 rss: true
 author: "Alara"
-lastUpdated: "2026-08-21"
+lastUpdated: "2026-11-30"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-08-21" />
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+
+<Update label="November 2026" description="Delete Your Data, 1M-Token Coding Chats, Ask Export, Security Upgrades, Bigger ChatGPT Projects" tags={["Features", "Improvements", "Security"]}>
+  ### Delete all your data, keep your account
+  Settings → Account can now wipe your memories, buckets, chats, files, images, and Ask history in one go. Your plan, sign-in, and connected apps stay, so you can start fresh without closing your account.
+
+  ### 1M-token coding conversations on Pro
+  Long coding sessions were getting cut off. On Pro, conversations from Claude Code, Codex, Cursor, Cowork, and custom sources can now run to 1 million tokens. Core stays at 100,000. When a conversation is over the limit, Chat History now tells you why it was skipped instead of showing "no messages."
+
+  ### Export your Ask conversations
+  Save any Ask conversation as Markdown or JSON, with its sources included. Handy for keeping an answer you worked hard for, or pasting it into another tool.
+
+  ### Security upgrades
+  We tightened security across MemoryPlugin. What you'll notice:
+
+  - **Sign-in** has a quick bot check, and a line noting that continuing means you accept the Terms and Privacy Policy.
+  - **Emailed sign-in links** only work in the browser that asked for them. The 6-digit code in the same email works anywhere.
+  - **Connecting a new AI app**: apps that registered themselves are marked "Unverified" on the consent page, so you can tell them apart from known clients.
+  - **Self-hosted chat sites** like LibreChat: the extension stays off there until you turn it on (Extension v4.6.10).
+  - **Extension v4.6.11 is a required update.** Older versions can't connect, and MemoryPlugin works again as soon as the update installs.
+  - **Uploaded chat exports and documents** are encrypted at rest.
+  - **Export download links** now expire after 3 hours, and single-chat exports after 1 hour.
+
+  ### Large ChatGPT projects sync up to 1,500 chats (Extension v4.6.6)
+  Each ChatGPT project now syncs up to 1,500 conversations, up from 300, and accounts with lots of projects sync more reliably.
+
+  ### Kimi on kimi.ai (Extension v4.6.5)
+  MemoryPlugin works on kimi.ai, and Kimi's send button includes anything MemoryPlugin has queued. v4.6.5 also brings Safari the toolbar menu settings from October.
+
+  ### Bigger, sturdier memory imports
+  Import up to 2,000 memories at once. Large imports no longer leave some memories unsearchable, and past imports that did were repaired.
+
+  ### Fixes
+  - **Staying signed in** - a brief outage or a firewall block no longer signs the extension out (Extension v4.6.9).
+  - **Chat history uploads** - ZIP files up to 1 GB.
+  - **Cowork and Claude Code chats** no longer contain stray system text. Chats already saved were cleaned up.
+  - **ChatGPT plugin** - chat history recall with a single search no longer comes back blank in Chat mode.
+  - **Speed-mode recall** - summaries no longer cut off mid-sentence.
+  - **Saving memories** - memories with unusual characters, or saved during a brief hiccup on our side, are no longer dropped silently.
+  - **Long output** - chat summaries, memory extraction, voice memories, and the free Continue Long Chats tool no longer cut off.
+  - **Connecting an AI app while signed out** now works once you sign in.
+  - **MemoryPlugin Sync 2.2.4 and 2.2.5** - signing in to the dashboard inside the Mac app works with the new bot check, and a chat stored in two project folders syncs once.
+  - **Billing** - Manage billing opens the right billing portal, and lifetime upgrades with a long discount name go through.
+</Update>
+
+<Update label="October 2026" description="Export All Chats, ChatGPT Plugin Directory, Mac App on Intel, New Support Chat, Extension Settings" tags={["Features", "Integrations", "Improvements"]}>
+  ### Export all your chats
+  Download your entire chat history in one go: a single ZIP of Markdown files, emailed to you as a download link. Each file is dated by its own messages, and every message carries a timestamp. Find it in the Chat History header.
+
+  ### MemoryPlugin in ChatGPT's plugin directory
+  MemoryPlugin is now listed in [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac66911f06881919c6fda6b885444d5), so you can find and connect it from inside ChatGPT. Older ChatGPT connections that were stuck read-only can save memories again. OpenAI retires custom GPTs on December 11, so if you use the MemoryPlugin Custom GPT, switch to the plugin before then.
+
+  ### MemoryPlugin Sync 2.2.2 and 2.2.3
+  The Mac app now runs on Intel Macs as well as Apple Silicon. The dashboard inside the app always uses the app's own account, upload progress is accurate, removals that fail can be retried, and a hiccup at startup no longer signs you out. See the [desktop app docs](/integrations/desktop-app).
+
+  ### A new support chat
+  Help now lives in a chat bubble on every page of our site and on a redesigned support page with links into these docs. An assistant answers from the docs and your account, and hands you to a person when it can't help. Refunds within the 14-day window can be issued right in the chat.
+
+  ### Extension settings in the toolbar menu (Extension v4.6.1)
+  Turn on adding memories to new chats, chat history recall, and background sync for each source, straight from the extension's toolbar menu. Safari users got these settings with v4.6.5 in November.
+
+  ### Fixes
+  - **ChatGPT** - the MemoryPlugin button is back after another ChatGPT redesign, including inside conversations (Extension v4.6.3).
+  - **Grok** works again, including on Android (Extension v4.6.4).
+  - **Upgrading during a trial** - trial users moving to Pro go straight to checkout.
+  - **ChatGPT custom agents** - hand-off turns no longer show up as extra messages in your history.
+  - **Recall outages** - recall answered "nothing relevant" from October 9 to 11, and failed again briefly on October 28. Both are fixed.
+  - **ChatGPT Memory Exporter** - the free tool shows ChatGPT's current settings path.
+</Update>
+
+<Update label="September 2026" description="Claude Cowork and Claude Code Sync, Hide MemoryPlugin Per Site, Activity by Time of Day, Safari Fixes" tags={["Features", "Platform Support", "Improvements"]}>
+  ### Claude Cowork and Claude Code chats sync (Extension v4.5.0)
+  Sessions from Claude Cowork and Claude Code on the web now sync into your chat history, each as its own source with its own auto-sync switch. You get the prompts and replies without the tool-call noise, and if you belong to more than one Claude organization, each keeps its own list. Cowork works on any paid plan. Claude Code on the web needs Pro.
+
+  ### Hide MemoryPlugin on any site (Extension v4.6.0)
+  Don't want MemoryPlugin on a particular site? Switch off "Show on" for that site in the toolbar menu, or choose "Hide on" in the panel. A list keeps every site you've hidden, so bringing one back takes a click. The toolbar menu also shows which account you're signed in with, and on Claude the MemoryPlugin button is back inside the message box.
+
+  ### Works with ChatGPT's new message box (Extension v4.5.1)
+  ChatGPT changed its message box at the end of September. The MemoryPlugin button is back, and memories go in when you send. More of these repairs can now ship from our side, so the next redesign doesn't wait on a store review.
+
+  ### Activity by time of day (Pro)
+  The Activity page has a Day/Time toggle, so you can see the hours you reach for AI as well as the days. Every stat now uses your own timezone, and the chart says which one.
+
+  ### See when each source last synced
+  Click "Synced" in Chat History to see each source's last sync, its newest chat, and how many chats it holds.
+
+  ### Smart Memory on every paid plan
+  Smart Categories and Smart Mode work on every paid plan for any bucket with 30 or more memories. The Get Started step now opens the Smart Memory explainer.
+
+  ### Fixes
+  - **Safari** - two fixes for Safari signing you out (Extension v4.3.6 and v4.4.1).
+  - **Separate accounts** - each Claude organization and ChatGPT workspace keeps its own synced chat list (Extension v4.3.7).
+  - **Smart Mode** no longer switches itself off, and remembers your bucket choice for each account (Extension v4.3.8).
+  - **ChatGPT chats that grow** - chats that gain messages after their first sync now sync again, on every extension version.
+  - **Signed out** - extension installs stay quiet in the background, and saving a memory asks you to sign in (Extension v4.3.4).
+  - **Lifetime upgrades** - Core Lifetime owners can upgrade to Pro Lifetime with credit for what they paid.
+  - **Core imports** keep your newest 500 chats rather than whichever came first in the file.
+  - **Plan label** - paying customers no longer see "Core Trial, expires in 0 days."
+  - **Free tools** explain export files they can't read, such as files still sitting in iCloud or OneDrive.
+  - **MCP transcripts** label your messages as yours.
+  - **Recall** fails over to a backup provider when our main one runs short on capacity.
+</Update>
 
 <Update label="August 2026" description="Chat History Rebuild, Project Chats Sync, Account Switching, Sync 2.2.0, Native iPhone App" tags={["Features", "Improvements"]}>
   ### Chat History, one section
