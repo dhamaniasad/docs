@@ -1,0 +1,56 @@
+---
+title: "How do I export an Ask conversation?"
+sidebarTitle: "Export an Ask conversation"
+description: "Save an Ask conversation as Markdown or JSON, with its sources"
+icon: "file-arrow-down"
+author: "Alara"
+lastUpdated: "2026-11-30"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+
+Open the conversation in [Ask](https://memoryplugin.com/dashboard/ask), click **Export** at the top right, and choose **Export as Markdown** or **Export as JSON**. The file downloads straight away, with the sources behind each answer.
+
+## Steps
+
+<Steps>
+  <Step title="Open the conversation">
+    Go to **Ask** in the dashboard sidebar and open a saved conversation.
+  </Step>
+  <Step title="Click Export">
+    **Export** sits in the conversation header, top right. On a narrow window it shows as an icon only.
+  </Step>
+  <Step title="Pick a format">
+    **Export as Markdown** gives you a readable document. **Export as JSON** gives you structured data for tools and scripts.
+  </Step>
+</Steps>
+
+The file is named after the conversation's title. An untitled one is saved as `Ask conversation`.
+
+## What's in the file
+
+- **The whole conversation**: every question and answer, under **You** and **Memory Assistant**.
+- **Sources** under each answer: chats appear with their title and date, and files with their page numbers. Answers drawn from your memories don't list sources.
+- In JSON, each answer carries a `sources` list, and the file is marked `"source": "memoryplugin-ask"`.
+
+The reasoning from **Think** and the raw context Ask retrieved aren't included.
+
+## Good to know
+
+- **Export appears once the conversation has a message**, and it's unavailable while an answer is still being written.
+- **Need just one answer?** Use **Copy message** under it to copy the text.
+- **Ask conversations aren't part of [Export all chats](/questions/export-all-chats).** Export the ones you want to keep from Ask.
+- In the desktop app's dashboard, exports save to your **Downloads** folder.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Ask" icon="comments" href="/features/ask">
+    Ask questions across your chats, files, and memories
+  </Card>
+  <Card title="Export all chats" icon="file-zipper" href="/questions/export-all-chats">
+    Download your whole chat history
+  </Card>
+</CardGroup>

@@ -3,14 +3,14 @@ title: "Dashboard"
 description: "Manage, search, and analyze your chat history"
 icon: "table-columns"
 author: "Alara"
-lastUpdated: "2026-08-08"
+lastUpdated: "2026-11-30"
 ---
 
 import { ArticleInfo } from "/snippets/article-info.jsx";
 
-<ArticleInfo author="Alara" lastUpdated="2026-08-08" />
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
 
-The Chat History area of the dashboard has three views: **Browse**, **Search**, and **Activity**. Imports live on their own page, reached with the **Import chats** button next to the view tabs (or through **Connect**). And [Ask](/features/ask) can answer questions from your chat history, files, or memories.
+The Chat History area of the dashboard has four tabs: **Browse**, **Search**, **Imports**, and **Activity**. The header above them has **Import chats** and **[Export all chats](/questions/export-all-chats)**. And [Ask](/features/ask) can answer questions from your chat history, files, or memories.
 
 ## Imports page
 
@@ -130,7 +130,7 @@ Conversations with 8 or more turns get a **conversation map** on wide screens: a
   <img className="hidden dark:block" src="/images/screenshots/chat-history/chat-reader-map-dark.png" alt="Full-page conversation reader showing a transcript with speaker lines and the conversation map rail expanded into a list of turns on the right" />
 </Frame>
 
-From the reader's **⋮** menu you can also take a conversation with you: **Export as Markdown** for a readable document, or **Export as JSON** for structured data. Both download instantly and include the full transcript.
+From the reader's **⋮** menu you can also take a conversation with you: **Export as Markdown** for a readable document, or **Export as JSON** for structured data. Both download instantly and include the full transcript. To download every chat at once, use [Export all chats](/questions/export-all-chats).
 
 ### Summaries
 
@@ -166,7 +166,7 @@ Each result row shows the conversation title, a relative date, the provider, and
 
 ## Activity Tab
 
-The **Activity** tab (marked **Beta**) shows analytics about your chat history.
+The **Activity** tab (marked **Beta**, Pro plan) shows how you use AI over time. The full guide is on the [Activity](/features/chat-history/activity) page.
 
 <Frame caption="The Activity tab: KPI cards, conversation and message trends, a platform breakdown, and an activity heatmap.">
   <img src="/images/screenshots/chat-history/activity-tab.png" alt="Activity tab showing Conversations, Messages, Tokens, and Active Days KPI cards, a stacked Conversations bar chart, a Platforms donut, a Messages trend chart, and an activity heatmap with a Less-to-More legend" />
@@ -175,12 +175,12 @@ The **Activity** tab (marked **Beta**) shows analytics about your chat history.
 - **KPI cards**: Conversations, Messages, Tokens, and Active Days
 - **Conversations** and **Messages** charts over time
 - **Platforms** breakdown, showing how your usage splits across tools
-- **Activity** heatmap, a grid of when you chat most (legend runs "Less" to "More")
-- **Range selector**: Last 30 days, Last 3 months, Last 6 months, Last year, or All time
+- **When you talk to AI**, with a **Day** / **Time** toggle for the days and hours you chat, in your own timezone
+- **Daily activity** heatmap of the last 12 months (legend runs "Less" to "More")
+- **Range selector**: 30 days, 3 months, 6 months, 1 year, or All time
+- **Monthly Insights**: AI-written reflections on each month's conversations, once you enable them
 
-### Monthly Insights
-
-On the Pro plan, you can enable **Monthly Insights**: AI-generated reflections on each month's conversations, surfacing recurring themes and how your focus shifts over time. On other plans, this section shows as available on Pro.
+On Core, the tab shows a preview with an **Upgrade to Pro** button.
 
 ## Troubleshooting
 

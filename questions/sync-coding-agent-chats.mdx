@@ -1,0 +1,78 @@
+---
+title: "How do I sync my Claude Code, Codex, Cursor, and Cowork chats?"
+sidebarTitle: "Sync coding agent chats"
+description: "Bring coding sessions into your chat history: the Mac app for local sessions, the browser extension for Claude Cowork and Claude Code on the web"
+icon: "code"
+author: "Alara"
+lastUpdated: "2026-11-30"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+
+Where a session runs decides how it syncs. Sessions on your Mac sync through the MemoryPlugin desktop app. Sessions that run in Claude's cloud sync through the browser extension.
+
+| Sessions from | Sync with | Plan |
+|---|---|---|
+| Claude Code, Codex, and Cursor on your Mac | [Desktop app](/integrations/desktop-app) | Pro |
+| Claude Code on the web (claude.ai/code) | [Browser extension](/integrations/browser-extension) | Pro |
+| Claude Cowork | [Browser extension](/integrations/browser-extension) | Any paid plan |
+
+Once synced, they appear in [Chat History](https://memoryplugin.com/dashboard/chat-history) as their own sources (**Claude Code**, **Codex**, **Cursor**, **Claude Code Remote**, and **Claude Cowork**), and every AI connected to MemoryPlugin can recall them.
+
+## On your Mac: Claude Code, Codex, and Cursor
+
+<Steps>
+  <Step title="Install the desktop app">
+    Download it from [memoryplugin.com/download](https://memoryplugin.com/download). It runs on Apple Silicon and Intel Macs with macOS 12.3 or later.
+  </Step>
+  <Step title="Sign in">
+    Click **Sign in with MemoryPlugin**.
+  </Step>
+  <Step title="Choose what syncs">
+    The app lists the chats it found before anything uploads. Mark any you'd rather keep off MemoryPlugin with **Don't sync**, then click the **Sync** button, which shows how many chats will go.
+  </Step>
+  <Step title="Let it keep going">
+    After your first sync, **Sync automatically** carries on in the background. A chat syncs once it's been quiet for 15 minutes.
+  </Step>
+</Steps>
+
+By default the app sends only your prompts and each turn's final answer. Tool output, file contents, terminal commands, and the model's thinking stay on your Mac. To include every assistant message, turn off **Focused sync** in the app's **Settings → Sync**. For everything else the app does, see [Desktop App (Mac)](/integrations/desktop-app).
+
+## In the browser: Claude Cowork and Claude Code on the web
+
+<Steps>
+  <Step title="Open Claude in the right organization">
+    Sign in to [claude.ai](https://claude.ai) in the same browser as the extension, and switch to the organization whose sessions you want. If you belong to more than one, each keeps its own list.
+  </Step>
+  <Step title="Turn on the switches">
+    Open the extension panel's **Settings** tab and, under **Background Sync**, turn on **Auto-sync Claude Cowork conversations**, **Auto-sync Claude Code Remote conversations**, or both. In the extension's toolbar menu the same switches are called **Claude Cowork** and **Claude Code on the web**.
+  </Step>
+  <Step title="Check on it">
+    The extension syncs new sessions once an hour. Open the **Sync** tab to see what's synced, or click **Synced** in Chat History to see when each source last synced.
+  </Step>
+</Steps>
+
+You get your prompts and Claude's replies, without the tool-call noise.
+
+- **Claude Code on the web** syncs sessions that ran in Anthropic's cloud. Sessions that ran on your own computer come in through the desktop app instead, so nothing is counted twice.
+- **Claude Cowork** syncs sessions that ran in the cloud. Sessions that ran only on your computer aren't synced.
+- Empty sessions are skipped.
+
+If the extension asks you to *open Claude in the organization you want to sync*, open claude.ai, switch to that organization, and refresh.
+
+## Long sessions
+
+On Pro, a single coding conversation can be up to 1 million tokens. On Core the limit is 100,000. If a conversation is over the limit, Chat History tells you it was skipped and why.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Desktop App (Mac)" icon="desktop" href="/integrations/desktop-app">
+    Sync settings, per-chat controls, and quick search
+  </Card>
+  <Card title="Turn on auto-sync" icon="rotate" href="/questions/enable-auto-sync">
+    Background sync for your other AI chats
+  </Card>
+</CardGroup>

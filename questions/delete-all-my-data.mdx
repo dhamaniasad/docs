@@ -1,0 +1,76 @@
+---
+title: "How do I delete all my data?"
+sidebarTitle: "Delete all my data"
+description: "Permanently delete your memories, chat history, and files, and keep your account and plan"
+icon: "trash-can"
+author: "Alara"
+lastUpdated: "2026-11-30"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+
+Open **Settings**, go to the **Account** tab, and use **Delete all my data**. It permanently deletes your memories, chat history, files, and everything MemoryPlugin generated from them. Your account and plan stay, so you can start fresh.
+
+<Warning>
+This can't be undone. If you want a copy, [export your memories](/questions/export-my-memories) and [export all your chats](/questions/export-all-chats) first, and download the chat export before you delete. An export that's still being prepared is cancelled when deletion starts.
+</Warning>
+
+## Before you start
+
+- **Turn off chat sync** anywhere it's on: **Background Sync** in the browser extension's Settings, and **Sync automatically** in the [desktop app](/integrations/desktop-app). Otherwise they keep syncing chats after the wipe, and the desktop app can upload the coding chats on your Mac again.
+- **Let running imports finish.** You can't delete while a chat import is still processing.
+
+## Steps
+
+<Steps>
+  <Step title="Open account settings">
+    Click your account menu in the dashboard (it shows your email and plan), choose **Settings**, then open the **Account** tab. You can also go straight to [memoryplugin.com/dashboard?settings=account](https://memoryplugin.com/dashboard?settings=account).
+  </Step>
+  <Step title="Start the deletion">
+    Under **Delete all my data**, click **Delete my data**. The dialog lists what will be deleted and what you keep.
+  </Step>
+  <Step title="Confirm">
+    Type `DELETE` in capitals and click **Delete everything**.
+  </Step>
+  <Step title="Let it run">
+    Deletion runs in the background and can take a few minutes. You can close the window. When it's done you'll see **All your data has been deleted.** Click **Reload dashboard** to start fresh.
+  </Step>
+</Steps>
+
+## What gets deleted
+
+- Memories and buckets, including any sharing on buckets you own
+- Imported and synced chat history, including chats you'd excluded
+- Uploaded files and images
+- Ask conversations
+- Everything generated from your data, such as monthly insights, memory suggestions, and knowledge graphs
+- Chat exports waiting to be downloaded
+
+## What you keep
+
+- Your account, sign-in, plan, and billing
+- API keys and connected apps, so your AI tools stay connected
+- Your settings
+
+The next time you save a memory, it goes into a fresh **General** bucket.
+
+## Good to know
+
+- **Only you can start it, from the dashboard.** API tokens and connected AI apps can't trigger a deletion.
+- **No email is sent.** The Account tab shows the progress, and if you reopen it while a deletion is running, it picks up where it left off.
+- **If it fails**, you'll see **We couldn't finish deleting your data.** Click **Try again**, and contact support if it keeps failing.
+- **Team accounts.** If your account is part of a team, contact support to delete your data.
+- **Closing your account.** Deleting your data keeps your account. To close the account itself, contact support.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Export all chats" icon="file-zipper" href="/questions/export-all-chats">
+    Take a copy of your chat history first
+  </Card>
+  <Card title="Export memories" icon="file-export" href="/questions/export-my-memories">
+    Download your memories as CSV, JSON, or text
+  </Card>
+</CardGroup>

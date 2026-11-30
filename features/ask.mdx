@@ -3,12 +3,12 @@ title: "Ask"
 description: "Query your chat history, memories, and files from one interface"
 icon: "messages"
 author: "Alara"
-lastUpdated: "2026-07-04"
+lastUpdated: "2026-11-30"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
 
 You know you worked out the deployment plan with an AI a few weeks back, but which chat was it in? And did that detail end up in a memory or a file? Ask is the one tool in the dashboard that answers natural-language questions about everything you have stored in MemoryPlugin. You type a question, it searches the source you point it at, and it writes back an answer with links to the originals so you can check its work.
 
@@ -68,6 +68,8 @@ Ask does not search across modes at once. If you are not sure where something li
 ## Conversations are saved
 
 Ask keeps each conversation in a sidebar and auto-generates a title after your first exchange, so you can return to a line of questioning instead of starting over. If the bucket or file collection behind a saved conversation is later deleted, the conversation becomes read-only: you can still read it, but you cannot send new messages.
+
+To keep a conversation outside MemoryPlugin, click **Export** in its header and choose Markdown or JSON. The file includes the sources behind each answer. See [Export an Ask conversation](/questions/export-an-ask-conversation).
 
 ## How it works
 
