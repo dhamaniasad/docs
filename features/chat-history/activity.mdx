@@ -1,0 +1,74 @@
+---
+title: "Activity"
+description: "See how you use AI over time: trends, platforms, the days and hours you chat, and monthly insights"
+icon: "chart-column"
+author: "Alara"
+lastUpdated: "2026-11-30"
+---
+
+import { ArticleInfo } from "/snippets/article-info.jsx";
+
+<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+
+The **Activity** tab in [Chat History](https://memoryplugin.com/dashboard/chat-history/stats) turns your imported and synced chats into a picture of how you use AI: how much, on which platforms, and on which days and hours. It's in **Beta** and comes with the Pro plan.
+
+<Note>
+On Core, the Activity tab shows a preview with an **Upgrade to Pro** button.
+</Note>
+
+## Pick a time range
+
+Choose **30 days** (the default), **3 months**, **6 months**, **1 year**, or **All time**. Charts group your activity by day for 30 days, by week for 3 and 6 months, and by month for 1 year and All time.
+
+The headline numbers are compared with the previous period of the same length, so you can see whether you're using AI more or less than before. All time has no comparison, and it starts from the month of your first message.
+
+## What the page shows
+
+- **A summary** at the top: how many days you talked with AI in the range, your busiest day, week, or month, the platform you used most, and how many messages a conversation usually runs to.
+- **Insights**: patterns worth knowing, such as how much more active you are on weekdays.
+- **When you talk to AI**: the days and hours you reach for AI. See [the time view](#the-time-view) below.
+- **Totals**: **Conversations**, **Messages**, **Tokens**, and **Active days**.
+- **Charts**: **Conversations** over time, stacked by platform; **Platforms**, your split across tools; and **Messages** over time.
+- **Daily activity**: a heatmap of the last 12 months, one square per day, from **Less** to **More**. It always covers 12 months, whatever range you pick.
+
+## The time view
+
+The **When you talk to AI** card has a **Day** / **Time** toggle.
+
+- **Day** shows which days of the week you chat most.
+- **Time** shows 24 bars, one per hour of the day. Hover a bar to see how many sessions fell in that hour.
+
+A line under the chart sums it up, such as *You talk to AI most around 3 PM.*
+
+A session counts each conversation once for every hour it was active on a given day, so one long chat across an afternoon shows up in each hour it ran.
+
+Every stat on the page uses your browser's timezone, and the card's caption names it (for example *Last 30 days · America/New York*).
+
+<Note>
+With **1 year** or **All time** selected, this card covers the last 12 months.
+</Note>
+
+## Monthly Insights
+
+Click **Enable Monthly Insights** to get an AI-written look back at each month of your conversations: what you worked on, recurring themes, and how your focus shifted.
+
+When you turn it on, MemoryPlugin writes one for every past month that has chats. After that, a new one arrives on the 2nd of each month for the month before. Click **View all** to read them, **Show earlier months** to go further back, and **Disable** to turn them off.
+
+## What counts
+
+- Only chats you've imported or synced. To fill the page, [import your chat history](/features/chat-history/importing) or [turn on auto-sync](/questions/enable-auto-sync).
+- Messages need a timestamp to count.
+- Chats you've excluded are never counted.
+
+If you haven't imported anything yet, the tab shows **No activity yet** with a **Go to Import** button.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Chat History Dashboard" icon="table-columns" href="/features/chat-history/dashboard">
+    Browse, search, and manage your chats
+  </Card>
+  <Card title="Import chat history" icon="upload" href="/features/chat-history/importing">
+    Bring in your past conversations
+  </Card>
+</CardGroup>

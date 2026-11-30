@@ -41,6 +41,7 @@
               "questions/save-a-memory",
               "questions/auto-inject-memories",
               "questions/enable-auto-sync",
+              "questions/sync-coding-agent-chats",
               "questions/import-chat-history",
               "questions/search-past-conversations",
               "questions/keep-a-chat-private",
@@ -48,6 +49,9 @@
               "questions/turn-on-smart-memory",
               "questions/import-chatgpt-memories",
               "questions/export-my-memories",
+              "questions/export-all-chats",
+              "questions/export-an-ask-conversation",
+              "questions/delete-all-my-data",
               "questions/find-api-token",
               "questions/use-on-mobile"
             ]
@@ -85,6 +89,7 @@
               "features/chat-history/introduction",
               "features/chat-history/importing",
               "features/chat-history/dashboard",
+              "features/chat-history/activity",
               "features/chat-history/using"
             ]
           },
