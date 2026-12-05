@@ -27,7 +27,7 @@ Most people run both: the MemoryPlugin plugin for your memory inside ChatGPT, pl
     Open **Plugins** in the ChatGPT sidebar, search for MemoryPlugin, and select **Install plugin**. Sign in to MemoryPlugin, tick the trust box, and select **Continue**. The [ChatGPT Plugin](/integrations/chatgpt-plugin) page walks through it.
   </Step>
   <Step title="Ask for it by name">
-    Start your message with `@MemoryPlugin`, for example `@MemoryPlugin what did I decide about pricing?` If you don't, ChatGPT may answer from its own memory instead.
+    Start your message with `@MemoryPlugin`, for example `@MemoryPlugin what did I decide about pricing?` If you don't, ChatGPT may answer from its own memory instead. To skip this step, tell ChatGPT once in your custom instructions or a Project's instructions, for example "At the start of each new chat, load my memories from MemoryPlugin." See [Set it up once with instructions](/integrations/chatgpt-plugin#set-it-up-once-with-instructions).
   </Step>
   <Step title="Add the extension for chat sync">
     On your computer, install the [browser extension](/integrations/browser-extension) and turn on [ChatGPT sync](/questions/enable-auto-sync). Your new ChatGPT chats then flow into your history, where the plugin, Claude, and every other tool can search them.
@@ -76,7 +76,7 @@ This walkthrough was recorded before the plugin launched. The browser extension 
 
 ## Limitations
 
-- The plugin doesn't load your memories when a chat starts, and ChatGPT doesn't always call it on its own. Ask for `@MemoryPlugin` by name.
+- The plugin doesn't load your memories when a chat starts, and ChatGPT doesn't always call it on its own. Ask for `@MemoryPlugin` by name, or say so once in your custom or Project instructions.
 - The plugin searches your chat history but can't capture it. Syncing your ChatGPT chats runs through the extension on a computer.
 - The extension does not inject on its own by default. You click the button to activate a chat, or turn on **Automatically add memories in new conversations** in the extension settings (it injects after a 5-second countdown you can cancel).
 - ChatGPT splits large history exports into multiple files (`conversations-001.json`, `conversations-002.json`, and so on). Select all of them when you import.

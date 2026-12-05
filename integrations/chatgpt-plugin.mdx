@@ -41,7 +41,9 @@ Using ChatGPT through a work account? See [ChatGPT Business](/platforms/chatgpt-
 
 ## Use it
 
-ChatGPT decides on its own when to call a plugin, and it often skips MemoryPlugin. Your memories also don't load by themselves when you start a chat. Without a nudge, ChatGPT tends to answer from its own built-in memory. The reliable way is to ask for MemoryPlugin by name:
+ChatGPT decides on its own when to call a plugin, and it often skips MemoryPlugin. Your memories also don't load by themselves when you start a chat. Without a nudge, ChatGPT tends to answer from its own built-in memory. You can nudge it in each message, or [once in your instructions](#set-it-up-once-with-instructions).
+
+In a single message, ask for MemoryPlugin by name:
 
 - Type `@`, pick **MemoryPlugin**, then ask your question: `@MemoryPlugin what did I decide about pricing?`
 - Select **+** in the message box and choose MemoryPlugin.
@@ -58,6 +60,14 @@ Some things to try:
 | `@MemoryPlugin search my uploaded files for the pricing sheet` | Searches files you've uploaded to MemoryPlugin |
 
 When you don't name a bucket, new memories go to General. Naming a bucket that doesn't exist yet creates it.
+
+### Set it up once with instructions
+
+Instead of naming MemoryPlugin every time, tell ChatGPT once in its instructions. This is also how you get memories loaded at the start of every chat, and how you keep each part of your life in its own bucket.
+
+- **Every chat:** add a line to your custom instructions (**Settings → Personalization**), for example "At the start of each new chat, load my memories from MemoryPlugin."
+- **One Project:** add a line to that Project's instructions, for example "In this project, load and save memories in my Work bucket in MemoryPlugin."
+- **One account:** if you use separate ChatGPT accounts, such as a personal one and a work one, give each its own custom instructions, for example "Use my Personal bucket in MemoryPlugin" on the personal account.
 
 ## What it can do
 
@@ -101,7 +111,7 @@ The Custom GPT and the plugin read the same account, so every memory you saved t
 
 Two things work differently:
 
-- The Custom GPT loaded your memories at the start of every chat. The plugin waits until you ask, so start with `@MemoryPlugin` when you want your context.
+- The Custom GPT loaded your memories at the start of every chat. The plugin waits until you ask. To get the old behavior back, add "At the start of each new chat, load my memories from MemoryPlugin" to your [custom instructions](#set-it-up-once-with-instructions).
 - The Custom GPT only ran on the models OpenAI allowed for GPTs. The plugin works in your regular chats, on the model you've selected.
 
 If you built your own GPT with MemoryPlugin actions, see [Integrate into Your Own Custom GPT](/integrations/custom-gpt-integration) for what happens to it.
@@ -110,7 +120,7 @@ If you built your own GPT with MemoryPlugin actions, see [Integrate into Your Ow
 
 <AccordionGroup>
   <Accordion title="ChatGPT answered without checking MemoryPlugin">
-    ChatGPT picks plugins on its own and often skips MemoryPlugin, especially when its built-in memory has something similar. Start your message with `@MemoryPlugin`, or name it in the request.
+    ChatGPT picks plugins on its own and often skips MemoryPlugin, especially when its built-in memory has something similar. Start your message with `@MemoryPlugin`, or name it in the request. To stop repeating yourself, put it in your [custom instructions](#set-it-up-once-with-instructions).
   </Accordion>
   <Accordion title="There's more than one MemoryPlugin in the @ menu">
     Older setups show up as extra entries, such as a connection you added yourself in developer mode, or the Custom GPT. They all read the same account, so pick the plugin from the directory. If you added MemoryPlugin yourself in developer mode, you can remove that older connection in **Settings → Plugins**.
