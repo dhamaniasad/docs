@@ -63,11 +63,13 @@ When you don't name a bucket, new memories go to General. Naming a bucket that d
 
 ### Set it up once with instructions
 
-Instead of naming MemoryPlugin every time, tell ChatGPT once in its instructions. This is also how you get memories loaded at the start of every chat, and how you keep each part of your life in its own bucket.
+Instead of naming MemoryPlugin every time, tell ChatGPT once in its instructions. This is also how you get memories loaded at the start of every chat, and how you file each part of your life into its own bucket.
 
 - **Every chat:** add a line to your custom instructions (**Settings → Personalization**), for example "At the start of each new chat, load my memories from MemoryPlugin."
-- **One Project:** add a line to that Project's instructions, for example "In this project, load and save memories in my Work bucket in MemoryPlugin."
-- **One account:** if you use separate ChatGPT accounts, such as a personal one and a work one, give each its own custom instructions, for example "Use my Personal bucket in MemoryPlugin" on the personal account.
+- **One Project:** add a line to that Project's instructions (**Project settings → Instructions**), for example "In this project, save memories to my Work bucket in MemoryPlugin."
+- **One account:** if you use separate ChatGPT accounts, such as a personal one and a work one, give each its own custom instructions, for example "Save memories to my Personal bucket in MemoryPlugin" on the personal account.
+
+ChatGPT follows a bucket instruction when it saves. When it loads memories, it may still read from all your buckets. Create the bucket before you add the instruction, in the [dashboard](https://memoryplugin.com/dashboard) or by asking `@MemoryPlugin create a Work bucket`.
 
 ## What it can do
 
@@ -86,9 +88,9 @@ Quality mode for chat history recall and summaries of very long conversations ne
 
 ## Approvals
 
-ChatGPT decides when to ask you before a plugin acts. To change it, go to **Settings → Plugins → MemoryPlugin** and pick a **Permission** level: **Always ask**, **Allow read actions**, **Allow low-risk actions**, or **Allow all actions**. Not every account offers all four.
+ChatGPT decides when to ask you before a plugin acts. To change it, go to **Settings → Plugins → MemoryPlugin** and pick a **Permission** level: **Always ask**, **Allow read-only tools**, **Allow low-risk tools** (the default), or **Allow all tools**.
 
-Searching counts as a read. Saving, editing, or moving a memory counts as a change, so depending on the level you pick, ChatGPT may ask you to approve it first. Some work accounts don't show this setting, because the workspace admin controls it.
+Searching counts as a read. Saving, editing, or moving a memory counts as a change, so depending on the level you pick, ChatGPT may ask you to approve it first. Some work accounts don't show this setting, because the workspace admin controls it. When ChatGPT does ask, select **See details** on the approval card to see exactly what it will send to MemoryPlugin, including the bucket.
 
 ## What ChatGPT shares with MemoryPlugin
 
