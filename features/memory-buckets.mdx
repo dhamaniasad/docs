@@ -3,12 +3,12 @@ title: "Memory Buckets"
 description: "Organize your memories into separate contexts with MemoryPlugin's bucket system"
 icon: "folder"
 author: "Alara"
-lastUpdated: "2026-07-04"
+lastUpdated: "2026-12-05"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
 
 Keep everything in one pile and your AI starts mixing your side project into your day job, or your dinner preferences into a work question. Memory buckets group related memories into separate, isolated collections. Think of them as folders for your memories.
 
@@ -72,11 +72,13 @@ Click the MemoryPlugin button, then pick a bucket from the dropdown to set which
 
 ### MCP server
 
-Ask the AI to load or store memories in a named bucket, or set a default bucket in your MCP client configuration.
+Ask the AI to load or store memories in a named bucket, for example "save this to my Work bucket." If you name a bucket that doesn't exist yet, it gets created. When you don't name one, new memories go to General. There is no default bucket setting in your MCP client configuration.
 
-### Custom GPT
+### ChatGPT plugin
 
-Ask the MemoryPlugin Custom GPT to work with a specific bucket, for example "Load memories from my Work bucket" or "Store this in my Personal bucket."
+Ask for a bucket by name, for example "@MemoryPlugin load memories from my Work bucket" or "@MemoryPlugin save this to my Personal bucket."
+
+To choose where ChatGPT saves without naming the bucket each time, put it in ChatGPT's instructions: a Project's instructions for one project, or your custom instructions for a whole account. For example, "In this project, save memories to my Work bucket in MemoryPlugin." Create the bucket first. ChatGPT follows this when saving, but when it loads memories it may still read from all your buckets. See [Set it up once with instructions](/integrations/chatgpt-plugin#set-it-up-once-with-instructions).
 
 ## Managing buckets
 

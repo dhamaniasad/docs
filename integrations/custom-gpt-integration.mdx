@@ -1,17 +1,22 @@
 ---
 title: "Integrate into Your Own Custom GPT"
+sidebarTitle: "Your Own Custom GPT (retiring)"
 description: "Add MemoryPlugin memory to a Custom GPT you build yourself, using Actions and the OpenAPI spec"
 icon: "puzzle-piece"
 author: "Alara"
-lastUpdated: "2026-08-07"
+lastUpdated: "2026-12-05"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 import EmailIndependence from '/snippets/email-independence.mdx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-08-07" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
 
-This page is for builders: it shows how to wire MemoryPlugin into a Custom GPT you create yourself, so your GPT can store and recall long-term memory. If you just want to use MemoryPlugin in ChatGPT without building anything, use the [official MemoryPlugin Custom GPT](/integrations/custom-gpt) instead.
+<Warning>
+**OpenAI retires custom GPTs on December 11, 2026.** OpenAI's migration tool can turn your GPT into a plugin, but custom actions don't carry over, so the MemoryPlugin action you set up here won't come with it. To keep memory in ChatGPT, install the [MemoryPlugin plugin](/integrations/chatgpt-plugin). To build memory into your own app or agent, use the [API](/integrations/api-integration) or the [remote MCP server](/integrations/remote-mcp-server).
+</Warning>
+
+This page is for builders: it shows how to wire MemoryPlugin into a Custom GPT you create yourself, so your GPT can store and recall long-term memory. If you just want to use MemoryPlugin in ChatGPT without building anything, install the [ChatGPT plugin](/integrations/chatgpt-plugin) instead.
 
 You add memory by importing MemoryPlugin's OpenAPI spec as a GPT Action and pasting in a short instruction block.
 
@@ -163,11 +168,11 @@ Once integrated, your Custom GPT can:
 
 <CardGroup cols={2}>
   <Card
-    title="Official MemoryPlugin Custom GPT"
-    icon="robot"
-    href="/integrations/custom-gpt"
+    title="ChatGPT Plugin"
+    icon="plug"
+    href="/integrations/chatgpt-plugin"
   >
-    Use the ready-made GPT instead of building your own
+    Memory in ChatGPT with nothing to build
   </Card>
   <Card
     title="API Reference"

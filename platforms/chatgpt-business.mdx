@@ -1,0 +1,81 @@
+---
+title: "ChatGPT Business"
+description: "Using MemoryPlugin in a ChatGPT Business, Enterprise, or Edu workspace"
+icon: "/images/logos/chatgpt.svg"
+author: "Alara"
+lastUpdated: "2026-12-05"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
+
+A work ChatGPT account plays by slightly different rules than a personal one. Your workspace admin decides which plugins you can use, and you can't export your chat history yourself. MemoryPlugin works in both situations, but a couple of steps change.
+
+Everything on the [ChatGPT](/platforms/chatgpt) page still applies. This page covers what's different in a Business, Enterprise, or Edu workspace.
+
+<Warning>
+Check your company's policy before you start. Syncing chats and saving memories copies that content into your MemoryPlugin account, which sits outside your ChatGPT workspace.
+</Warning>
+
+## The MemoryPlugin plugin
+
+In a Business workspace, plugins from ChatGPT's directory are allowed by default, so you can install MemoryPlugin yourself. Open **Plugins** in the sidebar, search for MemoryPlugin, and follow the [install steps](/integrations/chatgpt-plugin#install). Everyone connects their own MemoryPlugin account, so your memories stay yours.
+
+In Enterprise and Edu workspaces, an admin has to allow plugins first. If MemoryPlugin doesn't show up in Plugins, or installing it is blocked, ask your admin. OpenAI covers the admin side in [Admin controls for apps](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-in-apps-enterprise-edu-and-business).
+
+Once it's installed, start your message with `@MemoryPlugin` to use it. To file work memories in their own bucket, add a line like "Save memories to my Work bucket in MemoryPlugin" to this account's custom instructions, or to a Project's instructions for one project. See [Set it up once with instructions](/integrations/chatgpt-plugin#set-it-up-once-with-instructions).
+
+Depending on your workspace's settings, ChatGPT may ask you to confirm before MemoryPlugin saves or changes a memory.
+
+OpenAI doesn't use Business, Enterprise, or Edu workspace data to train its models by default, and that includes what ChatGPT reads from plugins.
+
+## Memory with the browser extension
+
+The browser extension works the same way in a workspace as in a personal account. Install the [browser extension](/integrations/browser-extension), open [chatgpt.com](https://chatgpt.com) in your workspace, and click the MemoryPlugin button to add memories to a chat.
+
+You don't need anything from your admin for this. The extension runs in your browser, not inside ChatGPT, so it isn't one of the workspace's plugins.
+
+## Chat history
+
+Business and Enterprise workspaces don't offer self-service data export, so the export file route on [Importing Chat History](/features/chat-history/importing) isn't open to you. Sync your chats with the extension instead. It reads your conversations straight from chatgpt.com, including chats inside Projects.
+
+<Steps>
+  <Step title="Switch to your workspace">
+    In ChatGPT, switch to the workspace you want to sync. The extension syncs whichever account or workspace you're signed into.
+  </Step>
+  <Step title="Sync your existing chats">
+    Open the MemoryPlugin panel, go to the **Sync** tab, and choose **Sync All**.
+  </Step>
+  <Step title="Keep new chats coming in">
+    In the panel's **Settings** tab, turn on **Auto-sync ChatGPT** under **Background Sync**. See [auto-sync](/questions/enable-auto-sync) for details.
+  </Step>
+</Steps>
+
+The first sync of a long history takes a while, because there's no export file to upload in one go. If you also have a personal ChatGPT account, switch to it and sync it separately. Once your chats are synced, the plugin can search them from inside ChatGPT.
+
+<AccordionGroup>
+  <Accordion title="Our admin added MemoryPlugin as a custom app before the plugin existed">
+    A custom app your admin created in developer mode keeps working and reads the same MemoryPlugin accounts. Members can install the directory plugin whenever they like. There's nothing to migrate.
+  </Accordion>
+  <Accordion title="Saving a memory fails, or MemoryPlugin says it's read-only">
+    Connections made before August 2026 could be read-only. Disconnect MemoryPlugin in **Settings → Plugins**, connect again, and approve.
+  </Accordion>
+</AccordionGroup>
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="ChatGPT Plugin" icon="plug" href="/integrations/chatgpt-plugin">
+    Install, permissions, and troubleshooting
+  </Card>
+  <Card title="ChatGPT" icon="comments" href="/platforms/chatgpt">
+    Everything else about using MemoryPlugin with ChatGPT
+  </Card>
+  <Card title="Browser Extension" icon="browser" href="/integrations/browser-extension">
+    Setup, the Sync tab, and settings
+  </Card>
+  <Card title="Chat History" icon="clock-rotate-left" href="/features/chat-history/introduction">
+    What syncing your history unlocks
+  </Card>
+</CardGroup>

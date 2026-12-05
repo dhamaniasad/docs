@@ -3,12 +3,12 @@ title: "Smart Memory"
 description: "AI-powered memory organization with categories and context-aware retrieval"
 icon: "brain"
 author: "Alara"
-lastUpdated: "2026-07-04"
+lastUpdated: "2026-12-05"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
 
 Once you've saved a few hundred memories, loading all of them into every chat starts to hurt: wasted tokens, a crowded context window, and answers that get worse because the model is wading through things it doesn't need. Smart Memory groups the memories in a bucket into categories, each with an AI-written summary, so your AI can load only the categories relevant to a conversation instead of the whole bucket.
 
@@ -96,7 +96,7 @@ Once a bucket has Smart Categories:
 - **Browser extension**: turn on **Smart Mode** and your AI can load specific categories in chat on ChatGPT, Claude, and other supported platforms.
 - **MCP server**: MCP clients can call `list_bucket_categories` and `list_category_memories` to browse categories and pull memories from one.
 - **TypingMind plugin**: exposes the same `list_bucket_categories` and `list_category_memories` functions.
-- **Custom GPT**: does not expose the category tools today. It works with buckets and memories, but not category-level loading.
+- **ChatGPT plugin**: ChatGPT can call the same `list_bucket_categories` and `list_category_memories` tools. Ask for a category by name, for example "@MemoryPlugin load my Travel category."
 
 ## When it helps most
 
