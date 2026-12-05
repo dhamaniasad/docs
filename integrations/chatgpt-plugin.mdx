@@ -1,0 +1,147 @@
+---
+title: "ChatGPT Plugin"
+description: "Use your MemoryPlugin memory inside ChatGPT on web, desktop, and mobile, installed from ChatGPT's plugin directory"
+icon: "/images/logos/chatgpt.svg"
+author: "Alara"
+lastUpdated: "2026-12-05"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+import EmailIndependence from '/snippets/email-independence.mdx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
+
+MemoryPlugin is in ChatGPT's plugin directory. Install it once and ChatGPT can search your memories, save new ones, and look through your chat history and uploaded files, on the web, in the desktop app, and on your phone. It reads the same MemoryPlugin account as every other tool you connect, so a memory you save in ChatGPT is there in Claude, Cursor, and everywhere else.
+
+There's nothing to install outside ChatGPT and no token to copy. You sign in to MemoryPlugin once and approve access.
+
+<Note>
+The plugin replaces the MemoryPlugin Custom GPT, which stops working when OpenAI retires custom GPTs on December 11, 2026. Your memories live in your MemoryPlugin account, so there's nothing to move. See [Switching from the Custom GPT](#switching-from-the-custom-gpt).
+</Note>
+
+## Install
+
+<Steps>
+  <Step title="Find MemoryPlugin">
+    In ChatGPT, open **Plugins** in the sidebar and search for MemoryPlugin. You can also go straight to [MemoryPlugin in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac66911f06881919c6fda6b885444d5).
+  </Step>
+  <Step title="Install it">
+    Select **Install plugin**. ChatGPT opens MemoryPlugin's sign-in page in a new tab.
+  </Step>
+  <Step title="Sign in and approve">
+    Sign in to MemoryPlugin if you aren't already. The approval screen lists what ChatGPT gets: reading your saved memories, creating and updating memories, and reading your chat history. Tick **I recognize and trust this URL**, then select **Continue**.
+  </Step>
+</Steps>
+
+The approval screen doesn't say which MemoryPlugin account you're signed into. If you have more than one, check the account in your [dashboard](https://memoryplugin.com/dashboard) before you approve.
+
+<EmailIndependence />
+
+Using ChatGPT through a work account? See [ChatGPT Business](/platforms/chatgpt-business) for what your admin controls.
+
+## Use it
+
+ChatGPT decides on its own when to call a plugin, and it often skips MemoryPlugin. Your memories also don't load by themselves when you start a chat. Without a nudge, ChatGPT tends to answer from its own built-in memory. The reliable way is to ask for MemoryPlugin by name:
+
+- Type `@`, pick **MemoryPlugin**, then ask your question: `@MemoryPlugin what did I decide about pricing?`
+- Select **+** in the message box and choose MemoryPlugin.
+- Name it in your request: "Using MemoryPlugin, find my notes on the Q3 launch."
+
+Some things to try:
+
+| Ask | What happens |
+|-----|--------------|
+| `@MemoryPlugin what do you know about my current projects?` | Searches your memories |
+| `@MemoryPlugin remember that I prefer concise answers with code examples` | Saves a new memory |
+| `@MemoryPlugin save this to my Work bucket` | Saves into a bucket you name |
+| `@MemoryPlugin find my past conversations about the Q3 marketing plan and summarize what was decided` | Searches your chat history |
+| `@MemoryPlugin search my uploaded files for the pricing sheet` | Searches files you've uploaded to MemoryPlugin |
+
+When you don't name a bucket, new memories go to General. Naming a bucket that doesn't exist yet creates it.
+
+## What it can do
+
+- **Memories.** Search, load, save, edit, and move memories between your buckets.
+- **Smart Memory.** List a bucket's categories and load just one of them.
+- **Chat history.** Search your synced and imported conversations, get a summary of one, or read the full transcript.
+- **Files.** Search documents you've uploaded to MemoryPlugin.
+
+Quality mode for chat history recall and summaries of very long conversations need the Pro plan. On Core, recall runs in speed mode.
+
+## What it doesn't do
+
+- **Capture your ChatGPT chats.** The plugin searches chat history that's already in MemoryPlugin. To keep new ChatGPT conversations coming in, run the [browser extension](/integrations/browser-extension) with [sync turned on](/questions/enable-auto-sync), or [import a ChatGPT export](/features/chat-history/importing). That's why most people [run both](/platforms/chatgpt#set-up).
+- **Delete memories.** Delete them in the [dashboard](https://memoryplugin.com/dashboard).
+- **Open buckets shared with you.** Buckets other people have shared with you don't appear in ChatGPT. All of your own buckets do, including any you've shared with others.
+
+## Approvals
+
+ChatGPT decides when to ask you before a plugin acts. To change it, go to **Settings → Plugins → MemoryPlugin** and pick a **Permission** level: **Always ask**, **Allow read actions**, **Allow low-risk actions**, or **Allow all actions**. Not every account offers all four.
+
+Searching counts as a read. Saving, editing, or moving a memory counts as a change, so depending on the level you pick, ChatGPT may ask you to approve it first. Some work accounts don't show this setting, because the workspace admin controls it.
+
+## What ChatGPT shares with MemoryPlugin
+
+These are OpenAI's rules for every plugin, from the MemoryPlugin listing and OpenAI's article on [apps in ChatGPT](https://help.openai.com/en/articles/11487775-apps-in-chatgpt):
+
+- When ChatGPT calls MemoryPlugin, it can include relevant parts of your conversation, and of ChatGPT's own memory, in the request.
+- If ChatGPT's Memory setting is on, ChatGPT may remember things it read from MemoryPlugin.
+- On Free, Plus, Go, and Pro, OpenAI may use information from plugins to train its models if **Improve the model for everyone** is on. Business, Enterprise, and Edu workspaces aren't used for training by default.
+
+## Disconnect or uninstall
+
+- **In ChatGPT:** go to **Settings → Plugins → MemoryPlugin**. Disconnect your account under **Connected accounts**, or select **Uninstall**.
+- **In MemoryPlugin:** go to **Connect → Tools** in the [dashboard](https://memoryplugin.com/dashboard) and disconnect ChatGPT. That ends every ChatGPT session at once, on every device.
+
+Disconnecting stops future access. Your memories stay in MemoryPlugin, and anything ChatGPT already saved to its own memory stays in ChatGPT.
+
+## Switching from the Custom GPT
+
+The Custom GPT and the plugin read the same account, so every memory you saved through the GPT is already there. Install the plugin and you're done.
+
+Two things work differently:
+
+- The Custom GPT loaded your memories at the start of every chat. The plugin waits until you ask, so start with `@MemoryPlugin` when you want your context.
+- The Custom GPT only ran on the models OpenAI allowed for GPTs. The plugin works in your regular chats, on the model you've selected.
+
+If you built your own GPT with MemoryPlugin actions, see [Integrate into Your Own Custom GPT](/integrations/custom-gpt-integration) for what happens to it.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="ChatGPT answered without checking MemoryPlugin">
+    ChatGPT picks plugins on its own and often skips MemoryPlugin, especially when its built-in memory has something similar. Start your message with `@MemoryPlugin`, or name it in the request.
+  </Accordion>
+  <Accordion title="There's more than one MemoryPlugin in the @ menu">
+    Older setups show up as extra entries, such as a connection you added yourself in developer mode, or the Custom GPT. They all read the same account, so pick the plugin from the directory. If you added MemoryPlugin yourself in developer mode, you can remove that older connection in **Settings → Plugins**.
+  </Accordion>
+  <Accordion title="Saving a memory fails, or MemoryPlugin says it's read-only">
+    Connections made before August 2026 could be read-only. Go to **Settings → Plugins → MemoryPlugin**, disconnect, then connect again and approve.
+  </Accordion>
+  <Accordion title="It connected the wrong MemoryPlugin account">
+    The approval screen uses whichever MemoryPlugin account your browser is signed into. Sign out at [memoryplugin.com](https://memoryplugin.com), sign in to the right account, then disconnect and reconnect MemoryPlugin in **Settings → Plugins**.
+  </Accordion>
+  <Accordion title="Chat history search finds nothing">
+    The plugin only searches history that's already in MemoryPlugin. Open Chat History in the [dashboard](https://memoryplugin.com/dashboard) and check that your conversations are there. If they aren't, sync them with the extension or import an export.
+  </Accordion>
+  <Accordion title="MemoryPlugin doesn't show up in Plugins">
+    On a work account, your admin may have turned plugins off or limited which ones you can install. See [ChatGPT Business](/platforms/chatgpt-business).
+  </Accordion>
+</AccordionGroup>
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="ChatGPT" icon="comments" href="/platforms/chatgpt">
+    The full ChatGPT setup, plugin plus extension
+  </Card>
+  <Card title="Browser Extension" icon="browser" href="/integrations/browser-extension">
+    Keep your ChatGPT chats syncing into your history
+  </Card>
+  <Card title="ChatGPT Business" icon="briefcase" href="/platforms/chatgpt-business">
+    Using MemoryPlugin in a work workspace
+  </Card>
+  <Card title="Chat History" icon="clock-rotate-left" href="/features/chat-history/introduction">
+    What the plugin can search
+  </Card>
+</CardGroup>

@@ -61,6 +61,7 @@
             "pages": [
               "integrations/overview",
               "integrations/browser-extension",
+              "integrations/chatgpt-plugin",
               "integrations/desktop-app",
               "integrations/remote-mcp-server",
               "integrations/mcp-server",

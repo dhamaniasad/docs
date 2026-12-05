@@ -2,12 +2,12 @@
 title: "How MemoryPlugin Works"
 description: "The memory model, how memories are stored and recalled, and how tokens are spent"
 author: "Alara"
-lastUpdated: "2026-07-04"
+lastUpdated: "2026-12-05"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
 
 Every new chat starts from zero. The model that felt like it knew you yesterday opens today with a blank slate, and you're back to re-explaining yourself. This page is about why that happens, and what MemoryPlugin does about it.
 
@@ -34,8 +34,8 @@ How the save happens depends on the integration:
 
     Done well this is invisible. The tradeoff: it rides inside the conversation rather than a clean tool call, so it depends on the AI following the instruction.
   </Tab>
-  <Tab title="Custom GPT">
-    ChatGPT Custom GPTs use OpenAI Actions, so memories are stored through a real function call rather than a marker in the text.
+  <Tab title="ChatGPT Plugin">
+    The ChatGPT plugin runs on MemoryPlugin's MCP server, so ChatGPT stores memories through a real tool call rather than a marker in the text.
   </Tab>
   <Tab title="MCP Server">
     MCP clients call the `store_memory` tool directly. No markers, no pasted instructions.
@@ -56,7 +56,7 @@ Only the memory text itself is sent to MemoryPlugin's servers, never your full c
 When you start a new conversation, MemoryPlugin makes your stored memories available to the AI:
 
 - **Browser Extension**: pressing the MemoryPlugin button injects your memories into the message before it's sent. You can also turn on automatic injection, which adds them to a new chat's first message after a five-second countdown you can cancel.
-- **Custom GPT, MCP Server, TypingMind Plugin**: the AI loads memories through a tool call, at the start of a chat or when you ask it to.
+- **ChatGPT Plugin, MCP Server, TypingMind Plugin**: the AI loads memories through a tool call, when it decides they're relevant or when you ask it to. In ChatGPT, asking for `@MemoryPlugin` by name is the reliable way.
 
 ## Chat history
 

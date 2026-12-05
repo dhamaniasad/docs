@@ -3,12 +3,12 @@ title: 'Integration Options'
 description: 'Choose the best way to integrate MemoryPlugin with your AI tools'
 icon: 'puzzle-piece'
 author: "Alara"
-lastUpdated: "2026-08-08"
+lastUpdated: "2026-12-05"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-08-08" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
 
 MemoryPlugin offers multiple integration methods to fit your workflow. Each option has its own strengths - choose based on your needs and technical comfort level.
 
@@ -16,7 +16,7 @@ MemoryPlugin offers multiple integration methods to fit your workflow. Each opti
 
 | Integration | Best For | Setup Time | Platforms |
 |------------|----------|------------|-----------|
-| **Custom GPT** | ChatGPT users who want instant setup | 30 seconds | ChatGPT (web, desktop & mobile apps) |
+| **ChatGPT Plugin** | Memory inside ChatGPT, including the mobile app | 1 minute | ChatGPT (web, desktop & mobile apps) |
 | **Browser Extension** | Best overall experience | 2 minutes | 21+ platforms (desktop & mobile) |
 | **Desktop App (Mac)** | Syncing Claude Code, Codex & Cursor chats | 2 minutes | macOS |
 | **MCP Server** | MCP ecosystem users | 5 minutes | 100+ MCP clients (including some mobile) |
@@ -28,16 +28,16 @@ MemoryPlugin offers multiple integration methods to fit your workflow. Each opti
 
 <CardGroup cols={2}>
   <Card
-    title="Custom GPT"
+    title="ChatGPT Plugin"
     icon="message"
-    href="/integrations/custom-gpt"
+    href="/integrations/chatgpt-plugin"
   >
-    **Easiest Setup** - Just click and chat
-    
+    **Inside ChatGPT** - Install from the plugin directory
+
     Perfect if you:
     - Use ChatGPT as your primary AI
-    - Want zero configuration
-    - Need mobile support
+    - Want memory in the ChatGPT mobile app
+    - Don't want to install anything else
   </Card>
   
   <Card
@@ -108,21 +108,25 @@ MemoryPlugin offers multiple integration methods to fit your workflow. Each opti
 
 ## Detailed Comparison
 
-### Custom GPT
-**[Start Using →](/integrations/custom-gpt)**
+### ChatGPT Plugin
+**[Set It Up →](/integrations/chatgpt-plugin)**
 
 <Tabs>
   <Tab title="Pros">
-    - Instant setup - just click the link
-    - No installation required
-    - Works on mobile ChatGPT app
-    - Always up-to-date
+    - Installs from inside ChatGPT, nothing else to install
+    - Works on web, desktop, and the mobile app
+    - Searches your memories, chat history, and uploaded files
   </Tab>
   <Tab title="Cons">
     - ChatGPT only
-    - Limited customization
+    - ChatGPT doesn't always call it, so you ask for `@MemoryPlugin` by name
+    - Can't capture your ChatGPT chats; sync needs the browser extension
   </Tab>
 </Tabs>
+
+<Note>
+The MemoryPlugin Custom GPT retires on December 11, 2026, along with every other custom GPT. The plugin replaces it.
+</Note>
 
 ### Browser Extension
 **[Install Extension →](/integrations/browser-extension)**
@@ -187,7 +191,7 @@ MemoryPlugin offers multiple integration methods to fit your workflow. Each opti
 
 <AccordionGroup>
   <Accordion title="I'm new to MemoryPlugin" icon="seedling">
-    Start with the **[Custom GPT](/integrations/custom-gpt)** if you use ChatGPT, or the **[Browser Extension](/integrations/browser-extension)** for other platforms. These are the easiest to set up and use.
+    Start with the **[ChatGPT Plugin](/integrations/chatgpt-plugin)** if you use ChatGPT, or the **[Browser Extension](/integrations/browser-extension)** for other platforms. These are the easiest to set up and use.
   </Accordion>
   
   <Accordion title="I use multiple AI platforms" icon="layer-group">
@@ -199,7 +203,7 @@ MemoryPlugin offers multiple integration methods to fit your workflow. Each opti
   </Accordion>
 
   <Accordion title="Can I combine them?" icon="circle-plus">
-    Yes, and on Claude it is the recommended setup: the **remote MCP server** lets Claude call your memory tools itself, and the **browser extension** keeps your chats syncing into chat history. The integrations share one memory, so mixing them never creates duplicates. Remember that ongoing chat history sync always needs the extension, whichever integration you read memories through.
+    Yes, and on Claude and ChatGPT it is the recommended setup: the **remote MCP server** on Claude, or the **ChatGPT plugin** on ChatGPT, lets the AI call your memory tools itself, and the **browser extension** keeps your chats syncing into chat history. The integrations share one memory, so mixing them never creates duplicates. Remember that ongoing chat history sync always needs the extension, whichever integration you read memories through.
   </Accordion>
   
   <Accordion title="I'm a developer" icon="code">
