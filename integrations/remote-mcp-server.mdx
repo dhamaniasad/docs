@@ -3,13 +3,13 @@ title: "Remote MCP server (hosted)"
 description: "Connect any MCP client to MemoryPlugin's hosted server over HTTP or SSE, with OAuth sign-in and no install"
 icon: "cloud"
 author: "Alara"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-10"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 import EmailIndependence from '/snippets/email-independence.mdx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-10" />
 
 Connect an MCP client to MemoryPlugin without running anything on your machine. The hosted Remote MCP server accepts connections over HTTPS, handles sign-in with OAuth 2.0 (PKCE), and supports Dynamic Client Registration (DCR) so most clients register themselves on the first connect.
 
@@ -181,6 +181,36 @@ See the [MCP Server](/integrations/mcp-server#available-tools) page for the full
   </Accordion>
   <Accordion title="Network or proxy issues">
     Allow outbound HTTPS to `www.memoryplugin.com`. Some corporate proxies block SSE, so prefer the HTTP streamable endpoint if your client supports it.
+  </Accordion>
+  <Accordion title="Windows: mcp-remote fails with a certificate error">
+    If Claude Desktop on Windows can't start `mcp-remote` and its log shows `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, Node.js can't verify the certificate chain on your network. This usually happens behind a corporate proxy or antivirus software that inspects secure connections.
+
+    Install `mcp-remote` once, instead of letting `npx` download it on every launch:
+
+    ```bash
+    npm install -g mcp-remote
+    ```
+
+    Then point Claude Desktop at Node.js directly and add `--use-system-ca`, so Node.js trusts the certificates Windows already trusts. Replace `YOUR-USERNAME` with your Windows user name, and check that the Node.js path matches your install:
+
+    ```json
+    {
+      "mcpServers": {
+        "memoryplugin": {
+          "command": "C:\\Program Files\\nodejs\\node.exe",
+          "args": [
+            "--use-system-ca",
+            "C:\\Users\\YOUR-USERNAME\\AppData\\Roaming\\npm\\node_modules\\mcp-remote\\dist\\proxy.js",
+            "https://www.memoryplugin.com/api/mcp/sse"
+          ]
+        }
+      }
+    }
+    ```
+
+    `--use-system-ca` needs Node.js 22.15 or newer. Restart Claude Desktop. The MemoryPlugin sign-in opens in your browser, and memories save normally after that.
+
+    If `npm install` fails with the same error, ask your IT team for your network's proxy certificate and point npm at it with `npm config set cafile <path-to-certificate>`. Don't turn off certificate checks.
   </Accordion>
   <Accordion title="I need static client credentials">
     Some clients require a pre-registered OAuth client instead of DCR. Check your client docs; if that is not supported, fall back to the local server.
