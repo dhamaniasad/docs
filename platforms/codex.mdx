@@ -3,12 +3,12 @@ title: 'Codex'
 description: 'Use MemoryPlugin with OpenAI Codex'
 icon: "/images/logos/codex.svg"
 author: "Alara"
-lastUpdated: "2026-10-18"
+lastUpdated: "2026-12-14"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-14" />
 
 <img src="/images/logos/codex.svg" alt="Codex" width="56" height="56" noZoom style={{ background: "#fff", borderRadius: "14px", padding: "10px", boxShadow: "0 1px 2px rgba(0,0,0,0.12)", boxSizing: "border-box" }} />
 
@@ -35,12 +35,13 @@ If you prefer a local process, configure the [local MCP server](/integrations/mc
 
 - **All MemoryPlugin tools over MCP.** Codex can recall and save memories, recall your chat history, and search your uploaded files.
 - **Cross-tool context.** What you told ChatGPT, Claude, or any other connected tool comes with you into your coding sessions.
+- **Built-in guidance.** At the start of each session, the remote MCP server tells Codex to check your memories and past chats before assuming anything about you or your work, and to save what you ask it to remember.
 
 ## Limitations
 
 - No browser extension in Codex. The connection is entirely over MCP.
 - Capturing your Codex sessions into your chat history needs the [MemoryPlugin desktop app](/integrations/desktop-app) (Mac). Syncing sessions requires a Pro plan.
-- Whether Codex calls the tools each turn is up to the model. If it forgets, ask it to check MemoryPlugin before answering.
+- Whether Codex calls the tools each turn is still up to the model. If it forgets, ask it to check MemoryPlugin before answering.
 
 ## Next steps
 

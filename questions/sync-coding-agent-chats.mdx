@@ -4,12 +4,12 @@ sidebarTitle: "Sync coding agent chats"
 description: "Bring coding sessions into your chat history: the Mac app for local sessions, the browser extension for Claude Cowork and Claude Code on the web"
 icon: "code"
 author: "Alara"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-14"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-14" />
 
 Where a session runs decides how it syncs. Sessions on your Mac sync through the MemoryPlugin desktop app. Sessions that run in Claude's cloud sync through the browser extension.
 
@@ -64,7 +64,11 @@ If the extension asks you to *open Claude in the organization you want to sync*,
 
 ## Long sessions
 
-On Pro, a single coding conversation can be up to 1 million tokens. On Core the limit is 100,000. If a conversation is over the limit, Chat History tells you it was skipped and why.
+On Pro and Max, a single coding conversation can be up to 1 million tokens. On Core the limit is 100,000. If a conversation is over the limit, Chat History tells you it was skipped and why.
+
+## Scheduled and repeated runs
+
+If an agent runs the same job again and again, such as a scheduled review or an eval, those sessions go to a separate **Automated** view in Chat History instead of your own chat list. They're kept in full but left out of memory search and your stats, so they don't drown out the work you did yourself. If a job is really yours, open it there and choose **Move back**. See [Automated runs](/features/chat-history/dashboard#automated-runs).
 
 ## Related
 

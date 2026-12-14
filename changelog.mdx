@@ -3,12 +3,47 @@ title: "Changelog"
 description: "Product updates and announcements for MemoryPlugin"
 rss: true
 author: "Alara"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-14"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-14" />
+
+<Update label="December 2026" description="Max Plan, Chat History Calendar, Automated Runs, Safer Memory Saves, Codex to Markdown" tags={["Features", "Improvements", "Security"]}>
+  ### Max, a new plan above Pro
+  Max is a new top tier with everything in Pro, sold monthly, yearly, or as a lifetime plan. It has no free trial. Read why it exists at [memoryplugin.com/max](https://www.memoryplugin.com/max). Anywhere these docs say a feature needs Pro, Max includes it too.
+
+  ### Browse your chats by week, month, and year
+  Browse in Chat History has a **List** / **Week** / **Month** / **Year** switch. Week lists each day's chats, Month marks the days you chatted, and Year shows a heatmap for every month. A new **All** / **Chats** / **Coding** switch narrows the list to chat apps or coding agents. See [Browse](/features/chat-history/dashboard#list-week-month-and-year).
+
+  ### Automated runs get their own view
+  Scheduled reviews, evals, and other agent jobs that start with the same prompt again and again now go to an **Automated** view, grouped by job. They're kept in full, but left out of memory search and your stats, so your own chats stand out. **Move back** returns a job you'd rather keep with your chats. See [Automated runs](/features/chat-history/dashboard#automated-runs).
+
+  ### The extension asks before saving memories you didn't request (Extension v4.6.13)
+  When a shared chat, a custom GPT or Gem, an earlier reply, or text elsewhere on the page asks to save a memory, the extension now shows a card and waits for you. It also turns itself on only at the exact addresses of the AI sites it supports. See [When MemoryPlugin asks before saving](/integrations/browser-extension#when-memoryplugin-asks-before-saving).
+
+  ### Works on ChatGPT's and Claude's redesigned chat pages (Extension v4.6.16 to v4.6.20)
+  Both sites changed their chat pages this month. The extension reads replies and saves memories reliably again, and on Claude the MemoryPlugin button sits next to the **+** button instead of covering your text.
+
+  ### ChatGPT setup goes through the plugin
+  With custom GPTs retiring, every ChatGPT setup path in MemoryPlugin now leads to the [ChatGPT plugin](/integrations/chatgpt-plugin). Old Custom GPT connections show a **Switch to the plugin** button.
+
+  ### Better memory in Claude Code and Codex
+  The remote MCP server now tells Claude Code and Codex at the start of each session to check MemoryPlugin before assuming anything about you. In Claude Code, the three core memory tools load up front instead of waiting behind tool search. The local MCP server package also gained `find_conversations` and message ranges.
+
+  ### New free tools
+  [Codex to Markdown](https://www.memoryplugin.com/tools/codex-to-markdown) exports your Codex chats from `~/.codex` as Markdown or JSON, right in your browser. Also new: [Claude File Combiner](https://www.memoryplugin.com/tools/claude-file-combiner), [Context Window Checker](https://www.memoryplugin.com/tools/chatgpt-context-window-checker), and [ChatGPT Export Merger](https://www.memoryplugin.com/tools/chatgpt-export-merger).
+
+  ### Fixes
+  - **Sign-in codes** in our emails now have 8 digits, entered one digit per box. Pasting and autofill still work.
+  - **Safari** signs in with its own connection. Each Safari sign-in gets its own line in your connected apps, and **Disconnect** signs out just that one (Extension v4.6.12). Claude chat sync works again for Claude logins that include an API organization (v4.6.14).
+  - **Chat History in the extension** keeps your list on screen when a connection drops, with a **Retry** button (Extension v4.6.15).
+  - **MemoryPlugin Sync 2.2.6** keeps auto-syncing while its window is hidden in the menu bar.
+  - **Chat summaries** name the chat's real platform instead of "unknown".
+  - **Claude Code sessions run from a Claude project** no longer show wrapper text, and their titles were rebuilt.
+  - **Uploads** with non-English characters in the file name go through.
+</Update>
 
 <Update label="November 2026" description="Delete Your Data, 1M-Token Coding Chats, Ask Export, Security Upgrades, Bigger ChatGPT Projects" tags={["Features", "Improvements", "Security"]}>
   ### Delete all your data, keep your account
