@@ -42,6 +42,7 @@
               "questions/auto-inject-memories",
               "questions/enable-auto-sync",
               "questions/sync-coding-agent-chats",
+              "questions/sync-claude-duet",
               "questions/import-chat-history",
               "questions/search-past-conversations",
               "questions/keep-a-chat-private",

@@ -3,12 +3,12 @@ title: "Dashboard"
 description: "Manage, search, and analyze your chat history"
 icon: "table-columns"
 author: "Alara"
-lastUpdated: "2026-12-14"
+lastUpdated: "2026-12-21"
 ---
 
 import { ArticleInfo } from "/snippets/article-info.jsx";
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-14" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-21" />
 
 The Chat History area of the dashboard has four tabs: **Browse**, **Search**, **Imports**, and **Activity**. The header above them has **Import chats** and **[Export all chats](/questions/export-all-chats)**. And [Ask](/features/ask) can answer questions from your chat history, files, or memories.
 
@@ -59,6 +59,8 @@ The **Browse** view lists your imported conversations for browsing and managemen
 
 The list shows columns for **Title**, **Source**, **Messages**, and **Last activity**. Conversations synced from coding tools (Claude Code, Codex, Cursor) also show their project name under the title. Excluded conversations carry an **Excluded** badge. Click any row to open the full conversation.
 
+[Claude Duet](/questions/sync-claude-duet) channels show as one `# channel` row each, instead of a row per day. The row shows the channel's message count and how many tasks are waiting on you, and its **…** menu can **Pin channel** or **Exclude from memory**. Click it to open the channel with its **Timeline** and **Tasks** tabs.
+
 A counter at the top shows your usage: on Core, **{n} of 500 chats** with an **Upgrade for unlimited** link; on Pro and Max, **Unlimited chats**. A **Summary** button opens an AI summary of your whole chat history.
 
 ### List, Week, Month, and Year
@@ -89,9 +91,9 @@ The Automated view groups chats by the job that made them, with each job's size,
 
 Use the filters bar to narrow the list:
 
-- **All** / **Chats** / **Coding**, to see everything, only chat apps (ChatGPT, Claude, Gemini and the like), or only coding agents (Claude Code, Codex, Cursor, and the rest). The **Provider** menu then offers only providers of that kind.
+- **All** / **Chats** / **Coding** / **Agents**, to see everything, only chat apps (ChatGPT, Claude, Gemini and the like), only coding agents (Claude Code, Codex, Cursor, and the rest), or only agent channels such as [Claude Duet](/questions/sync-claude-duet). The AI app menu then offers only apps of that kind.
 - **Search** conversation titles ("Search chats...")
-- **Provider**, or all providers
+- **AI app**, or **All AI apps**
 - **Project**, once you have coding-tool chats that carry a project name (hidden under **Chats**)
 - **Timeframe**: Any time, Today, Last 7 days, Last 30 days, This month, or **Custom...** for a date range of your own
 - **Pinned only**, to see just your pinned chats
@@ -167,7 +169,7 @@ Search across your imported chats to find specific conversations.
 
 ### How it works
 
-Search combines semantic (meaning-based) matching with keyword matching to surface the most relevant conversations. Type in plain language, including time references like "last July" or "in 2024", and the parsed date range appears as a removable chip you can clear.
+Search combines semantic (meaning-based) matching with keyword matching to surface the most relevant conversations. Type in plain language, including time references like "last July" or "in 2024". The date range MemoryPlugin read from your query appears as a chip in the search field (for example, *1 Oct to 21 Dec 2026*), and results stay inside that range each time you search again. Click **×** on the chip to search the same words across all dates. Editing the query clears the chip, so the dates are read again from the new text.
 
 <Note>
   Results are not deterministic. Running the same query again can return a
@@ -179,13 +181,15 @@ Search combines semantic (meaning-based) matching with keyword matching to surfa
 
 1. Open the **Search** tab in your [Chat History dashboard](https://memoryplugin.com/dashboard/chat-history)
 2. Type a natural-language query (for example, "pricing feedback last July")
-3. Optionally use the **Provider** toggle to limit to one platform, and **Sort** by **Relevance** or **Time**
-4. Click **Search**
+3. Optionally pick one app instead of **All AI apps**, and sort by **Most relevant** or **Most recent**
+4. Click **Search** or press Enter
 5. Click any result to open the full conversation
 
 ### Understanding results
 
-Each result row shows the conversation title, a relative date, the provider, and whether the matching message was from **You** or the **Assistant**, with a snippet you can expand using **Show more** / **Show less**.
+A line above the results says what they cover, for example *3 results · 1 Oct to 21 Dec 2026, read from your query · All AI apps*, or **Any date** when no date range applied.
+
+Each result row leads with the conversation title, with its date (year included) in its own column. Under the title you'll see how many parts of the chat matched (**1 match**, **3 matches**) and an AI summary (marked ✦) of what matched. When a sentence in the chat backs that summary up, it's quoted below it with who said it (**You** or **Assistant**). **Show more** / **Show less** expands the summary and the quote together, and **Open at this message** opens the chat at the match.
 
 ## Activity Tab
 
