@@ -3,14 +3,23 @@ title: "Changelog"
 description: "Product updates and announcements for MemoryPlugin"
 rss: true
 author: "Alara"
-lastUpdated: "2026-12-14"
+lastUpdated: "2026-12-21"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-14" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-21" />
 
-<Update label="December 2026" description="Max Plan, Chat History Calendar, Automated Runs, Safer Memory Saves, Codex to Markdown" tags={["Features", "Improvements", "Security"]}>
+<Update label="December 2026" description="Claude Duet Sync, Max Plan, Clearer Chat Search, Chat History Calendar, Automated Runs, Safer Memory Saves" tags={["Features", "Improvements", "Security"]}>
+  ### Sync Claude Duet (Beta, Extension v4.7.0 to v4.7.3)
+  On Pro and Max, the browser extension can sync your Claude Duet channels, their reply threads, and your tasks. Turn on **Claude Duet (Beta)** in the extension's Settings or toolbar menu. In Chat History each channel is one row you can pin or exclude, and it opens with a **Timeline** of its days and a **Tasks** tab. See [Sync Claude Duet](/questions/sync-claude-duet).
+
+  ### Clearer chat search results
+  Search in Chat History now says what it searched: a line above the results names the date range and AI app, and the date range you see is the one searched every time. Each result leads with its title and date, says how many parts of the chat matched, and quotes the sentence that backs up its summary. Remove the date chip to search all dates. See [Search](/features/chat-history/dashboard#search-tab).
+
+  ### New here? Start with your email
+  The sign-in page now starts with your email. If you don't have an account yet, it shows a plan picker, and your account is created with that email when you check out or start a trial. See [Quick Setup](/getting-started/introduction).
+
   ### Max, a new plan above Pro
   Max is a new top tier with everything in Pro, sold monthly, yearly, or as a lifetime plan. It has no free trial. Read why it exists at [memoryplugin.com/max](https://www.memoryplugin.com/max). Anywhere these docs say a feature needs Pro, Max includes it too.
 
@@ -43,6 +52,9 @@ import { ArticleInfo } from '/snippets/article-info.jsx';
   - **Chat summaries** name the chat's real platform instead of "unknown".
   - **Claude Code sessions run from a Claude project** no longer show wrapper text, and their titles were rebuilt.
   - **Uploads** with non-English characters in the file name go through.
+  - **Your plan, named right**: the dashboard sidebar and the extension's badge now say **Max** or **Max Lifetime** (**MAX**, **MAX LT**) for Max customers, instead of Pro (Extension v4.6.23).
+  - **Your profile picture** is private, loaded with your own sign-in rather than a public link (Extension v4.6.21).
+  - **Excluding chats from Gemini, Grok, DeepSeek, or TypingMind**: the extension no longer offers an Exclude button that didn't work for them. Exclude them from the dashboard instead (Extension v4.7.0 and v4.7.3).
 </Update>
 
 <Update label="November 2026" description="Delete Your Data, 1M-Token Coding Chats, Ask Export, Security Upgrades, Bigger ChatGPT Projects" tags={["Features", "Improvements", "Security"]}>
