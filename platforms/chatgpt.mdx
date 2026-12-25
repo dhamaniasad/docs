@@ -3,12 +3,12 @@ title: "ChatGPT"
 description: "Using MemoryPlugin with ChatGPT"
 icon: "/images/logos/chatgpt.svg"
 author: "Alara"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-25"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-05" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-25" />
 
 <img src="/images/logos/chatgpt.svg" alt="ChatGPT" width="56" height="56" noZoom style={{ background: "#fff", borderRadius: "14px", padding: "10px", boxShadow: "0 1px 2px rgba(0,0,0,0.12)", boxSizing: "border-box" }} />
 
@@ -27,7 +27,7 @@ Most people run both: the MemoryPlugin plugin for your memory inside ChatGPT, pl
     Open **Plugins** in the ChatGPT sidebar, search for MemoryPlugin, and select **Install plugin**. Sign in to MemoryPlugin, tick the trust box, and select **Continue**. The [ChatGPT Plugin](/integrations/chatgpt-plugin) page walks through it.
   </Step>
   <Step title="Ask for it by name">
-    Start your message with `@MemoryPlugin`, for example `@MemoryPlugin what did I decide about pricing?` If you don't, ChatGPT may answer from its own memory instead. To skip this step, tell ChatGPT once in your custom instructions or a Project's instructions, for example "At the start of each new chat, load my memories from MemoryPlugin." See [Set it up once with instructions](/integrations/chatgpt-plugin#set-it-up-once-with-instructions).
+    Start your message with `@MemoryPlugin`, for example `@MemoryPlugin what did I decide about pricing?` If you don't, ChatGPT may answer from its own memory instead. To skip this step, add one line to your custom instructions, once: "Make extensive, proactive use of MemoryPlugin. It has chat history data from all the AI tools I use." See [where to paste it](/questions/make-your-ai-use-memoryplugin#chatgpt).
   </Step>
   <Step title="Add the extension for chat sync">
     On your computer, install the [browser extension](/integrations/browser-extension) and turn on [ChatGPT sync](/questions/enable-auto-sync). Your new ChatGPT chats then flow into your history, where the plugin, Claude, and every other tool can search them.
@@ -76,7 +76,7 @@ This walkthrough was recorded before the plugin launched. The browser extension 
 
 ## Limitations
 
-- The plugin doesn't load your memories when a chat starts, and ChatGPT doesn't always call it on its own. Ask for `@MemoryPlugin` by name, or say so once in your custom or Project instructions.
+- The plugin doesn't load your memories when a chat starts, and ChatGPT doesn't always call it on its own. Ask for `@MemoryPlugin` by name, or [add one line to your custom instructions](/questions/make-your-ai-use-memoryplugin#chatgpt) so it checks on its own.
 - The plugin searches your chat history but can't capture it. Syncing your ChatGPT chats runs through the extension on a computer.
 - The extension does not inject on its own by default. You click the button to activate a chat, or turn on **Automatically add memories in new conversations** in the extension settings (it injects after a 5-second countdown you can cancel).
 - ChatGPT splits large history exports into multiple files (`conversations-001.json`, `conversations-002.json`, and so on). Select all of them when you import.

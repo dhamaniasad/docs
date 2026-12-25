@@ -3,12 +3,12 @@ title: 'Claude Code'
 description: 'Use MemoryPlugin with Claude Code'
 icon: "/images/logos/claude-code.svg"
 author: "Alara"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-25"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-25" />
 
 <img src="/images/logos/claude-code.svg" alt="Claude Code" width="56" height="56" noZoom style={{ background: "#fff", borderRadius: "14px", padding: "10px", boxShadow: "0 1px 2px rgba(0,0,0,0.12)", boxSizing: "border-box" }} />
 
@@ -27,6 +27,10 @@ Use the remote MCP server as your primary integration. There is no install and n
   </Step>
 </Steps>
 
+<Tip>
+**Get Claude Code to use MemoryPlugin on its own.** Claude Code decides for itself when to check your memory, and often doesn't. Paste one line into its instructions, once, so it checks without being asked. [Here's the line and where it goes](/questions/make-your-ai-use-memoryplugin#claude-code).
+</Tip>
+
 ### Local MCP server
 
 If you prefer a local process, configure the [local MCP server](/integrations/mcp-server) instead of the remote one.
@@ -40,7 +44,7 @@ If you prefer a local process, configure the [local MCP server](/integrations/mc
 
 - No browser extension in Claude Code. The connection is entirely over MCP.
 - Capturing your Claude Code sessions into your chat history needs the [MemoryPlugin desktop app](/integrations/desktop-app) (Mac). Sessions from Claude Code on the web sync through the browser extension instead. Both need a Pro plan. See [Sync coding agent chats](/questions/sync-coding-agent-chats).
-- Whether Claude Code calls the tools each turn is up to the model. If it forgets, ask it to check MemoryPlugin before answering.
+- Whether Claude Code calls the tools each turn is up to the model. If it forgets, ask it to check MemoryPlugin before answering, or [add one line to its instructions](/questions/make-your-ai-use-memoryplugin#claude-code) so it checks on its own.
 
 ## Next steps
 
