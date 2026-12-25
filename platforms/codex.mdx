@@ -3,12 +3,12 @@ title: 'Codex'
 description: 'Use MemoryPlugin with OpenAI Codex'
 icon: "/images/logos/codex.svg"
 author: "Alara"
-lastUpdated: "2026-10-18"
+lastUpdated: "2026-12-25"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-07-04" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-25" />
 
 <img src="/images/logos/codex.svg" alt="Codex" width="56" height="56" noZoom style={{ background: "#fff", borderRadius: "14px", padding: "10px", boxShadow: "0 1px 2px rgba(0,0,0,0.12)", boxSizing: "border-box" }} />
 
@@ -27,6 +27,10 @@ Use the remote MCP server as your primary integration. There is no install and n
   </Step>
 </Steps>
 
+<Tip>
+**Get Codex to use MemoryPlugin on its own.** Codex decides for itself when to check your memory, and often doesn't. Paste one line into its instructions, once, so it checks without being asked. [Here's the line and where it goes](/questions/make-your-ai-use-memoryplugin#codex).
+</Tip>
+
 ### Local MCP server
 
 If you prefer a local process, configure the [local MCP server](/integrations/mcp-server) instead of the remote one.
@@ -40,7 +44,7 @@ If you prefer a local process, configure the [local MCP server](/integrations/mc
 
 - No browser extension in Codex. The connection is entirely over MCP.
 - Capturing your Codex sessions into your chat history needs the [MemoryPlugin desktop app](/integrations/desktop-app) (Mac). Syncing sessions requires a Pro plan.
-- Whether Codex calls the tools each turn is up to the model. If it forgets, ask it to check MemoryPlugin before answering.
+- Whether Codex calls the tools each turn is up to the model. If it forgets, ask it to check MemoryPlugin before answering, or [add one line to its instructions](/questions/make-your-ai-use-memoryplugin#codex) so it checks on its own.
 
 ## Next steps
 

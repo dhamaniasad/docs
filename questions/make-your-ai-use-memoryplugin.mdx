@@ -1,0 +1,107 @@
+---
+title: "How do I get my AI to use MemoryPlugin on its own?"
+sidebarTitle: "Make your AI use it"
+description: "Paste one line into your AI's custom instructions, once, so it checks your memory without being asked"
+icon: "lightbulb"
+author: "Alara"
+lastUpdated: "2026-12-25"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-12-25" />
+
+Paste this line into your AI's custom instructions, once:
+
+```text wrap
+Make extensive, proactive use of MemoryPlugin. It has chat history data from all the AI tools I use.
+```
+
+From then on it checks MemoryPlugin by itself, instead of waiting for you to ask.
+
+## Why your AI needs this
+
+When you connect MemoryPlugin to ChatGPT, Claude, or a coding tool, it arrives as a tool the AI is allowed to use. The AI decides for itself when to use a tool, and it often skips MemoryPlugin. It answers from what's already in the chat, or from its own built-in memory, so it never sees what you told another AI last week.
+
+Custom instructions are read at the start of every chat. A line there tells your AI that MemoryPlugin exists and that you want it used. When we added this line to ChatGPT's instructions, ChatGPT began searching MemoryPlugin in chats where nobody had asked it to.
+
+You don't need this where only the browser extension runs. There, the extension adds your memories to the chat itself, when you click its button or automatically if you turn that on.
+
+## Where to paste it
+
+### ChatGPT
+
+On the web and in the desktop app:
+
+1. Open **Settings**, then **Personalization**.
+2. Under **Custom instructions**, select **ChatGPT**. If asked, select **Enable custom instructions**.
+3. Paste the line into **ChatGPT instructions** and select **Save**.
+
+Newer versions of ChatGPT call this section **Behavior**, with a box labeled **How ChatGPT responds**. Paste the line there.
+
+In the mobile app, open **Settings**, then **Customize ChatGPT**. Make sure **Enable customization** is on, then paste the line into **Custom Instructions**.
+
+<Note>
+Using Projects? A Project's own instructions take priority over your custom instructions, so add the line to the Project too: open the Project, select **•••**, then **Project settings**, then **Instructions**. In Enterprise and Edu workspaces, ChatGPT doesn't use your custom instructions inside Projects at all, so each Project needs the line.
+</Note>
+
+### Claude
+
+This works for claude.ai and Claude's desktop and mobile apps.
+
+1. Click your initials in the lower left corner and select **Settings**.
+2. Open **Your Claude**. Older versions call it **Account**.
+3. Paste the line under **Instructions**. Older versions call it **Instructions for Claude**.
+
+### Claude Code
+
+Add the line to your personal memory file, `~/.claude/CLAUDE.md`, which Claude Code reads in every project. To open it, type `/memory` in Claude Code and pick your user memory file.
+
+### Codex
+
+Add the line to `~/.codex/AGENTS.md`, which Codex reads in every project. In the Codex app, **Settings**, then **Personalization**, opens the same personal instructions for you to edit.
+
+### Grok Build (formerly Cursor)
+
+1. Open **Customize** in the sidebar.
+2. Select **Rules**.
+3. Add the line as a user rule.
+
+User rules are saved to your account and apply to all your projects.
+
+### Devin Desktop (formerly Windsurf)
+
+Add the line to your global rules file, `~/.devin/global_rules.md`, which applies to every project. To check that it loaded, open **Customize**, then **Rules**, which lists the rules the agent is using.
+
+### TypingMind
+
+1. Open **Models** in the left panel.
+2. Go to the **Global Settings** tab.
+3. Paste the line into **System Instruction**.
+
+### Any other app
+
+Connected MemoryPlugin to another app over MCP? Look for its custom instructions, system prompt, or rules setting, and paste the line there.
+
+## If it still skips MemoryPlugin
+
+Ask for it in the message itself:
+
+```text wrap
+Use MemoryPlugin to recall what you know about me before answering.
+```
+
+In ChatGPT, you can also start your message with `@MemoryPlugin`.
+
+If that doesn't work either, check that the connection is still active on the [Connect page](https://www.memoryplugin.com/dashboard/connect).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="ChatGPT Plugin" icon="plug" href="/integrations/chatgpt-plugin">
+    Install the plugin and set it up once with instructions
+  </Card>
+  <Card title="Remote MCP Server" icon="cloud" href="/integrations/remote-mcp-server">
+    Connect Claude, Claude Code, Codex, and other MCP apps
+  </Card>
+</CardGroup>

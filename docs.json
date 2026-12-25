@@ -37,6 +37,7 @@
           {
             "group": "Common Questions",
             "pages": [
+              "questions/make-your-ai-use-memoryplugin",
               "questions/add-memories-to-a-chat",
               "questions/save-a-memory",
               "questions/auto-inject-memories",

@@ -65,7 +65,7 @@ When you don't name a bucket, new memories go to General. Naming a bucket that d
 
 Instead of naming MemoryPlugin every time, tell ChatGPT once in its instructions. This is also how you get memories loaded at the start of every chat, and how you file each part of your life into its own bucket.
 
-- **Every chat:** add a line to your custom instructions (**Settings → Personalization**), for example "At the start of each new chat, load my memories from MemoryPlugin."
+- **Every chat:** add this line to your custom instructions: "Make extensive, proactive use of MemoryPlugin. It has chat history data from all the AI tools I use." [Where to paste it](/questions/make-your-ai-use-memoryplugin#chatgpt).
 - **One Project:** add a line to that Project's instructions (**Project settings → Instructions**), for example "In this project, save memories to my Work bucket in MemoryPlugin."
 - **One account:** if you use separate ChatGPT accounts, such as a personal one and a work one, give each its own custom instructions, for example "Save memories to my Personal bucket in MemoryPlugin" on the personal account.
 
@@ -113,7 +113,7 @@ The Custom GPT and the plugin read the same account, so every memory you saved t
 
 Two things work differently:
 
-- The Custom GPT loaded your memories at the start of every chat. The plugin waits until you ask. To get the old behavior back, add "At the start of each new chat, load my memories from MemoryPlugin" to your [custom instructions](#set-it-up-once-with-instructions).
+- The Custom GPT loaded your memories at the start of every chat. The plugin waits until you ask. To get ChatGPT to reach for your memory without being asked, add "Make extensive, proactive use of MemoryPlugin. It has chat history data from all the AI tools I use." to your [custom instructions](/questions/make-your-ai-use-memoryplugin#chatgpt).
 - The Custom GPT only ran on the models OpenAI allowed for GPTs. The plugin works in your regular chats, on the model you've selected.
 
 If you built your own GPT with MemoryPlugin actions, see [Integrate into Your Own Custom GPT](/integrations/custom-gpt-integration) for what happens to it.
