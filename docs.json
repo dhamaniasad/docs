@@ -208,7 +208,7 @@
       "anchors": [
         {
           "anchor": "Dashboard",
-          "href": "https://memoryplugin.com/dashboard",
+          "href": "https://www.memoryplugin.com/dashboard",
           "icon": "gauge"
         },
         {
@@ -237,13 +237,13 @@
     "links": [
       {
         "label": "Pricing",
-        "href": "https://memoryplugin.com/#pricing"
+        "href": "https://www.memoryplugin.com/#pricing"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Get Started",
-      "href": "https://memoryplugin.com/dashboard"
+      "href": "https://www.memoryplugin.com/dashboard"
     }
   },
   "contextual": {
