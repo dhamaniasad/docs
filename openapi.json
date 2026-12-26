@@ -1558,6 +1558,21 @@
             "type": "boolean",
             "default": false,
             "description": "Skip the AI reranking step. Faster but potentially less relevant ordering."
+          },
+          "after": {
+            "type": "string",
+            "description": "Only search messages at or after this time. ISO 8601; a bare date such as 2026-10-01 starts at 00:00 UTC that day. When after or before is set, dates in the query text are not read.",
+            "example": "2026-10-01"
+          },
+          "before": {
+            "type": "string",
+            "description": "Only search messages at or before this time. ISO 8601; a bare date such as 2026-12-21 covers that whole UTC day. Must not be earlier than after.",
+            "example": "2026-12-21"
+          },
+          "inferDateRange": {
+            "type": "boolean",
+            "default": true,
+            "description": "Read a date range from time words in the query, such as \"last July\". Set to false to search all dates. Ignored when after or before is set."
           }
         },
         "required": ["query"]

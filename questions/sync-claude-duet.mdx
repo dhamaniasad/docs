@@ -1,0 +1,79 @@
+---
+title: "How do I sync my Claude Duet channels?"
+sidebarTitle: "Sync Claude Duet"
+description: "Bring your Claude Duet channels, reply threads, and tasks into Chat History with the browser extension"
+icon: "comments"
+author: "Alara"
+lastUpdated: "2026-12-26"
+---
+
+import { ArticleInfo } from '/snippets/article-info.jsx';
+
+<ArticleInfo author="Alara" lastUpdated="2026-12-26" />
+
+The browser extension can sync [Claude Duet](https://claude.ai) into MemoryPlugin: your channels, the reply threads under each message, and your tasks. Once synced, every AI connected to MemoryPlugin can recall what you worked on with Duet, and Chat History shows each channel the way Duet does.
+
+<Note>
+Claude Duet sync is in **Beta** and needs **Pro** or **Max**. On Core the switch shows **Available with Pro**. It needs extension version 4.7.0 or later.
+</Note>
+
+## Turn it on
+
+<Steps>
+  <Step title="Open Claude in the same browser">
+    Sign in to [claude.ai](https://claude.ai) in the browser where the extension is installed, with the Claude account you use for Duet. The extension syncs the Claude account open in that browser.
+  </Step>
+  <Step title="Turn on the switch">
+    Open the extension panel's **Settings** tab and, under **Background Sync**, turn on **Auto-sync Claude Duet (Beta)**. In the extension's toolbar menu the same switch is called **Claude Duet (Beta)**. It stays off until you turn it on.
+  </Step>
+  <Step title="Check on it">
+    The extension syncs once an hour. To sync now, open the panel's **Sync** tab, pick **Claude Duet**, and run a sync.
+  </Step>
+</Steps>
+
+## What gets synced
+
+- **Your private Duet channels**, saved one day at a time, so a long-running channel stays easy to search by when things happened. A reply is kept with the message it answers, even when it came days later.
+- **Each task** as its own chat: the task card first, then the task's conversation.
+- **Only what changed.** After the first sync, the extension sends only the days and tasks that changed. If a sync is interrupted, the next one picks up where it stopped.
+
+If Duet rewrites one of its messages, MemoryPlugin keeps only the latest version.
+
+## Find Duet in Chat History
+
+In [Chat History](https://www.memoryplugin.com/dashboard/chat-history), **Browse** shows each Duet channel as a single `# channel` row, with its message count and how many tasks are waiting on you. Duet's main channel is called **Everything**. Choose **Agents** in the filter bar to see only channel rows.
+
+Click a channel to open it. It has two tabs:
+
+- **Timeline**: the channel's days in order, with replies folded under the message they answer (**3 replies**). A message that started a task shows a card for it with an **Open** button. Scroll up, or click **Show earlier days**, to load older days.
+- **Tasks**: your tasks grouped as **Needs a decision**, **Blocked**, **Open**, **Not started**, and **Done**, with **Waiting on you** on the ones that need you. Open a task to read its conversation, and use **View in timeline** to jump to the message that started it.
+
+Search, [Ask](/features/ask) citations, and the calendar views open a Duet result in the same channel view, landed on the right message or day.
+
+## Pin or exclude a channel
+
+From a channel's **…** menu in Browse, or in the channel itself:
+
+- **Pin channel** keeps it in your pinned chats. **Unpin channel** reverses it.
+- **Exclude from memory** removes the channel's chats from search and recall, and new messages in that channel stop being saved. The extension's Sync tab then shows the channel as **Excluded**.
+- **Include in memory** brings it back. Its days return as they're rebuilt, and the next sync sends anything Duet added while the channel was excluded.
+
+<Warning>
+Exclude a channel with extension version 4.7.3 or later. Older versions don't know a channel was excluded, so days refused while it was excluded are only sent again if Duet changes them.
+</Warning>
+
+## Good to know
+
+- Each browser keeps its own record of what it synced. If you sync Duet from two browsers set to different time zones, they can split days differently. Syncing from one browser avoids this.
+- Signing out of the extension clears its Duet sync record. The chats already in MemoryPlugin stay.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Sync coding agent chats" icon="code" href="/questions/sync-coding-agent-chats">
+    Claude Code, Codex, Cursor, and Claude Cowork
+  </Card>
+  <Card title="Chat History dashboard" icon="table-columns" href="/features/chat-history/dashboard">
+    Browse, search, and manage your synced chats
+  </Card>
+</CardGroup>
