@@ -3,13 +3,13 @@ title: "Browser Extension"
 description: "Use MemoryPlugin with any Chromium-based browser or Safari on iOS and macOS"
 icon: "browser"
 author: "Alara"
-lastUpdated: "2026-12-25"
+lastUpdated: "2026-12-26"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 import EmailIndependence from '/snippets/email-independence.mdx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-25" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-26" />
 
 The browser extension puts MemoryPlugin directly inside the AI sites you already use. It injects a small panel into the page so you can read and add memories, pull context from past chats, and sync your conversation history, all without leaving the chat. It works across 21+ platforms and is the most complete way to use MemoryPlugin.
 
@@ -60,14 +60,14 @@ Install the extension using the links below, or find them on your [MemoryPlugin 
 </CardGroup>
 
 <Note>
-After installation, sign up or log in to your [MemoryPlugin Dashboard](https://www.memoryplugin.com/dashboard) to start using the extension.
+After installation, sign in at [memoryplugin.com/signin](https://www.memoryplugin.com/signin) to start using the extension. New to MemoryPlugin? Enter your email there and you'll pick a plan next.
 </Note>
 
 ## The Panel
 
 On a supported site you get a round MemoryPlugin button floating on the page. Drag it anywhere; the extension remembers its position per site. Above it sits an **Add Memories** pill (it reads **Login** when you are signed out).
 
-Click the button to open the panel. The header shows **MemoryPlugin**, your plan badge (**CORE**, **PRO**, or **PRO LT**), a dark-mode toggle, and a close button.
+Click the button to open the panel. The header shows **MemoryPlugin**, your plan badge (**CORE**, **PRO**, **PRO LT**, **MAX**, or **MAX LT**), a dark-mode toggle, and a close button.
 
 <Frame caption="The MemoryPlugin panel: bucket row, your memories, and the tab bar (Memories, Sync, History, Account, Settings) along the bottom.">
   <img className="block dark:hidden" src="/images/screenshots/extension/panel-v4.png" alt="MemoryPlugin extension panel showing the General bucket, three memories, and the bottom tab bar with Memories, Sync, History, Account, and Settings" />
@@ -107,7 +107,7 @@ Without this step the AI cannot read your memories or create new ones for that c
 
 Depending on the platform, activation happens through one of two controls:
 
-- **Quick inject button** - a compact button inline in the composer where the platform's layout allows it. Its tooltip reads *"Inject Memories from chosen Bucket"*.
+- **Quick inject button** - a compact button inline in the composer where the platform's layout allows it. On Claude it sits next to the **+** button. Its tooltip reads *"Inject Memories from chosen Bucket"*.
 - **Add Memories pill** - on platforms where the inline button doesn't fit, a glass **Add Memories** pill appears above the floating MemoryPlugin button instead.
 
 <Frame caption="The Add Memories pill sits above the floating button when the inline control doesn't fit.">
@@ -139,6 +139,15 @@ When the extension detects and saves a new memory, it shows a confirmation toast
 <Frame caption="The confirmation toast the extension shows after saving a memory.">
   <img src="/images/screenshots/extension/memory-saved-toast.png" alt="Memory saved toast reading: Memory saved: User prefers TypeScript and Next.js for new projects" />
 </Frame>
+
+### When MemoryPlugin asks before saving
+
+Most saves happen without a prompt: you or the AI asked for the memory in the chat you're in. When a memory request comes from somewhere you didn't write it, the extension asks first with a card near the bottom of the page (extension 4.6.13 and later).
+
+- **This page wants to save a memory** appears for requests in a shared chat, from a custom GPT or Gem, in a chat that continues someone else's shared chat, or in text outside the conversation, such as a chat title in the sidebar. **Ignore** is the main button, because the page asked, not you. Choose **Save** if you do want it.
+- **This chat has a memory that isn't saved yet** appears for a request in an earlier reply of your own chat. Choose **Save** or **Not now**.
+
+The card flags a memory that **Contains a link** or **Reads like an instruction to your AI**, so check those before saving. Memories already in your account never bring up a card. **Ignore** on text outside the conversation stays ignored across that whole site.
 
 ### Save a highlight with "Extract memory"
 
@@ -186,6 +195,7 @@ The Sync tab captures new conversations directly from the platform you are on, s
 - DeepSeek
 - TypingMind
 - Claude Cowork and Claude Code on the web ([how](/questions/sync-coding-agent-chats))
+- Claude Duet, in Beta on Pro and Max ([how](/questions/sync-claude-duet))
 
 Open the Sync tab, then use the **Sync** dropdown for **Sync All**, **Sync current page**, or **Choose chats...**. Progress shows as *"{x} of {y} unsynced chats"* and you can cancel mid-run. Auto-sync (every hour, per platform) is toggled in Settings under Background Sync.
 
@@ -218,7 +228,7 @@ Open the **Settings** tab in the panel to control extension behavior:
 - **Chat History Recall** - let the AI recall context from past conversations when it needs it.
 - **Automatically add memories in new conversations** - inject on your first message in a new chat, after a 5-second countdown you can cancel.
 - **Maximum memories to load** - `25`, `50`, `100`, `150`, or `200`. Lower values load faster.
-- **Background Sync** - per-platform auto-sync toggles (Auto-sync ChatGPT, Claude, Gemini, Grok, DeepSeek, TypingMind, Claude Cowork, and Claude Code Remote conversations), plus a **View Sync Status & History** button. Claude Code Remote needs Pro.
+- **Background Sync** - per-platform auto-sync toggles (Auto-sync ChatGPT, Claude, Claude Cowork, Claude Code Remote, Gemini, Grok, DeepSeek, and TypingMind conversations, plus **Auto-sync Claude Duet (Beta)**), and a **View Sync Status & History** button. Claude Code Remote and Claude Duet need Pro.
 - **How MemoryPlugin Works** - reopen the onboarding tour.
 
 ### Hide MemoryPlugin on a site
@@ -298,7 +308,7 @@ The extension injects into 21+ AI sites, including:
 Your memories are stored on MemoryPlugin servers and are only accessible to you when logged in.
 </Info>
 
-- **You stay in control** - memories are added only when you activate a chat, turn on auto-add, or extract a highlight yourself.
+- **You stay in control** - memories are added only when you activate a chat, turn on auto-add, or extract a highlight yourself, and the extension asks before saving a memory you didn't request.
 - **Encrypted transmission** - all data moves over HTTPS.
 - **Authentication** - access requires you to be logged in.
 - **Bucket isolation** - memories stay separated by bucket for different contexts.
