@@ -3,14 +3,14 @@ title: "Changelog"
 description: "Product updates and announcements for MemoryPlugin"
 rss: true
 author: "Alara"
-lastUpdated: "2026-12-26"
+lastUpdated: "2026-12-27"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-26" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-27" />
 
-<Update label="December 2026" description="AI Wrapped, Claude Duet Sync, Max Plan, Claude Code and Codex Memory Files, Clearer Chat Search, Chat History Calendar" tags={["Features", "Improvements", "Security"]}>
+<Update label="December 2026" description="AI Wrapped, Claude Duet Sync, Max Plan, Claude Code and Codex Memory Files, Clearer Chat Search, Chat History Calendar, Monthly Summaries First" tags={["Features", "Improvements", "Security"]}>
   ### AI Wrapped: your year with AI
   See your year across every AI you use: the ones you leaned on, your habits, and the moments you'd half forgotten. It comes with every paid plan. Press **Make my AI Wrapped** at the top of your dashboard, and we'll email you when it's ready. You get one a year, so import any missing chats first. If you plan to share it, you can leave personal topics out. Not a customer yet? Try the [free version](https://www.memoryplugin.com/tools/ai-wrapped) with a chat export.
 
@@ -27,10 +27,18 @@ import { ArticleInfo } from '/snippets/article-info.jsx';
   The page now opens on your memories instead of a wall of controls, which helps most on a phone. **Add**, search, and a **Category** menu sit at the top, and import, export, and select are in the **…** menu. Open a category to read its description above its memories.
 
   ### Easier to get around your chats
-  All chats, Search, Activity, and Imports now sit in the sidebar under **Chats**. On a phone, tap the page title to switch between them.
+  All chats, Search, Activity, and Imports now sit in the sidebar under **Chats**. On a phone, tap the page title to switch between them. **Import** and **Export** are now on the All chats and Imports pages only, and your AI summary has moved to **About you** in the sidebar.
 
-  ### A clearer Activity page
-  Every AI app has its own color in the chart. Claude's apps are counted together, and so are ChatGPT and Codex, with each app's share listed underneath.
+  ### Activity opens on your month (Pro)
+  The Activity page now starts with your latest monthly summary, and you can step back through earlier months from there. Your numbers sit in one section below, with one date range for all of them. Messages you sent and replies from AI are counted separately. Every AI app has its own color in the chart. Claude's apps are counted together, and so are ChatGPT and Codex, with each app's share listed underneath.
+
+  Chats you import after turning on monthly summaries now get them too, for the last 12 full months. If a month couldn't be written, **Try again** now writes it.
+
+  ### A shorter Imports page
+  Imports is now two lists: **Synced apps**, with when the last chat came in from each, and **Imported files**. Drop an export anywhere on the page and MemoryPlugin works out which app it's from, then tells you what it found before anything uploads. You can queue several exports at once, and resuming an import that stopped halfway now works.
+
+  ### Switch buckets without the clutter
+  The bucket list shows each bucket's name and count, and a click anywhere on the row switches to it. Rename, share, and delete are in each bucket's **…** menu, so a stray tap can't start a delete.
 
   ### Clearer chat search results
   Search in Chat History now says what it searched: a line above the results names the date range and AI app, and the date range you see is the one searched every time. Each result leads with its title and date, says how many parts of the chat matched, and quotes the sentence that backs up its summary. Remove the date chip to search all dates. See [Search](/features/chat-history/dashboard#search-tab).
@@ -74,6 +82,9 @@ import { ArticleInfo } from '/snippets/article-info.jsx';
   - **Your profile picture** is private, loaded with your own sign-in rather than a public link (Extension v4.6.21).
   - **Excluding chats from Gemini, Grok, DeepSeek, or TypingMind**: the extension no longer offers an Exclude button that didn't work for them. Exclude them from the dashboard instead (Extension v4.7.0 and v4.7.3).
   - **Exporting** all your chats or memories asks you to confirm first, so a stray tap doesn't start one.
+  - **ChatGPT voice chats** now sync with what you and ChatGPT said out loud. Voice-only chats that were saved empty fill in the next time they sync.
+  - **Claude Code and Codex chats** show the date of their last message, so an idle chat no longer jumps to the top of your list. Chats already saved with a wrong date correct themselves when they get a new message.
+  - **The Claude memory page** fits phone screens.
   - **Deleting many long chats at once** no longer fails partway.
   - **On phones**, dashboard pages no longer scroll sideways.
   - **Lifetime upgrades** - Core Lifetime and Pro Lifetime owners can upgrade to Max Lifetime with credit for what they paid.
