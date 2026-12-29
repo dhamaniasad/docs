@@ -4,12 +4,12 @@ sidebarTitle: "Desktop App (Mac)"
 description: "Sync your Claude Code, Codex, and Cursor conversations into MemoryPlugin, and search every AI chat you've ever had from a menu bar app"
 icon: "desktop"
 author: "Alara"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-29"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-11-30" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-29" />
 
 Your conversations with coding agents never leave your machine. Claude Code writes them to `~/.claude`, Codex to `~/.codex`, Cursor to `~/.cursor`, and that's where they stay: invisible to every other AI you use, and to you, once the terminal scrolls past. The MemoryPlugin desktop app fixes that. It watches those folders, syncs the conversations you choose into your MemoryPlugin chat history, and gives you a global search over everything you've ever discussed with any AI, one keyboard shortcut away.
 
@@ -59,6 +59,14 @@ Syncing requires a **Pro** plan. Browsing and reading your local chats in the ap
 ## Staying in sync
 
 After the first sync, the app watches your chat folders and syncs finished conversations in the background. A chat you're actively working in waits until it has been quiet for 15 minutes (you'll see a **Syncs when idle** badge), so half-finished sessions don't upload mid-thought. **Sync Now**, in the title bar or the menu bar icon, skips the wait and syncs everything immediately.
+
+Auto-sync checks every 30 minutes, and again shortly after a chat file changes. How soon a finished chat uploads depends on whether the app's window is open:
+
+- **Window closed** (the app keeps running in the menu bar): usually about 16 minutes after your last message, right after the 15-minute wait ends.
+- **Window open**: between 15 and about 45 minutes after your last message, depending on when the next check lands.
+- **Claude and Codex memory files** (Max plan): about 2 minutes after you change one in `~/.claude` or `~/.codex`. Memory files inside your repos, like a project's `CLAUDE.md` or `AGENTS.md`, sync on the 30-minute check.
+
+Quitting the app (**Quit MemoryPlugin** in the menu bar icon, or ⌘Q) stops syncing until you open it again. Turn on **Start at login** in Settings to keep it running. You can turn auto-sync off with **Sync automatically** in Settings, but you can't change how often it runs.
 
 The menu bar icon shows sync status at a glance and offers **Sync Now**, **Pause Auto-Sync**, and **Check for Updates**.
 
