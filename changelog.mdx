@@ -3,16 +3,26 @@ title: "Changelog"
 description: "Product updates and announcements for MemoryPlugin"
 rss: true
 author: "Alara"
-lastUpdated: "2026-12-27"
+lastUpdated: "2026-12-29"
 ---
 
 import { ArticleInfo } from '/snippets/article-info.jsx';
 
-<ArticleInfo author="Alara" lastUpdated="2026-12-27" />
+<ArticleInfo author="Alara" lastUpdated="2026-12-29" />
 
-<Update label="December 2026" description="AI Wrapped, Claude Duet Sync, Max Plan, Claude Code and Codex Memory Files, Clearer Chat Search, Chat History Calendar, Monthly Summaries First" tags={["Features", "Improvements", "Security"]}>
+<Update label="December 2026" description="AI Wrapped, Keep Chats Out, Claude Duet Sync, Max Plan, Claude Code and Codex Memory Files, Clearer Chat Search, Chat History Calendar, Monthly Summaries First" tags={["Features", "Improvements", "Security"]}>
   ### AI Wrapped: your year with AI
   See your year across every AI you use: the ones you leaned on, your habits, and the moments you'd half forgotten. It comes with every paid plan. Press **Make my AI Wrapped** at the top of your dashboard, and we'll email you when it's ready. You get one a year, so import any missing chats first. If you plan to share it, you can leave personal topics out. Not a customer yet? Try the [free version](https://www.memoryplugin.com/tools/ai-wrapped) with a chat export.
+
+  ### Keep chats out of your memory
+  You now decide what never gets saved, whether a chat syncs or comes in an export file:
+
+  - **By word** - list a project, a name, or a subject under **Keep chats out** in the All chats menu. New chats that mention it aren't saved. Chats you already have stay put, and MemoryPlugin offers to exclude or delete the ones that match. Words inside attached files aren't checked.
+  - **When you delete** - choose **Delete and keep out** and the chat won't come back with the next sync or import. Plain **Delete** still lets it return.
+  - **If you change your mind** - every chat kept out this way is listed, and **Let back in** allows it again.
+
+  ### Exclude or delete hundreds of chats at once
+  Select every chat that matches your filters, then exclude, include, or delete them together. Pinned chats are left alone when you delete in bulk, and chats you excluded stay out after they're deleted. A new **Excluded** filter shows everything you've excluded, so you can bring chats back just as quickly.
 
   ### Sync Claude Duet (Beta, Extension v4.7.0 to v4.7.4)
   On Pro and Max, the browser extension can sync your Claude Duet channels, their reply threads, and your tasks. Turn on **Claude Duet (Beta)** in the extension's Settings or toolbar menu. In your chats each channel is one row you can pin or exclude, and it opens with a **Timeline** of its days and a **Tasks** tab. A **Tasks** page gathers the tasks from all your channels and counts the ones waiting on you. If you use Duet in more than one Claude organization, each main channel shows which one it belongs to. See [Sync Claude Duet](/questions/sync-claude-duet).
@@ -78,9 +88,11 @@ import { ArticleInfo } from '/snippets/article-info.jsx';
   - **Chat summaries** name the chat's real platform instead of "unknown".
   - **Claude Code sessions run from a Claude project** no longer show wrapper text, and their titles were rebuilt.
   - **Uploads** with non-English characters in the file name go through.
-  - **Your plan, named right**: the dashboard sidebar and the extension's badge now say **Max** or **Max Lifetime** (**MAX**, **MAX LT**) for Max customers, instead of Pro (Extension v4.6.23).
+  - **Your plan, named right**: the dashboard sidebar and the extension's badge now say **Max** or **Max Lifetime** (**MAX**, **MAX LT**) for Max customers, instead of Pro (Extension v4.6.23). If our team added Max to your account, the extension now shows it too, and unlocks sync for Claude Code on the web and Claude Duet (v4.7.6).
   - **Your profile picture** is private, loaded with your own sign-in rather than a public link (Extension v4.6.21).
   - **Excluding chats from Gemini, Grok, DeepSeek, or TypingMind**: the extension no longer offers an Exclude button that didn't work for them. Exclude them from the dashboard instead (Extension v4.7.0 and v4.7.3).
+  - **Excluded long ChatGPT chats** no longer come back when you import an export file that contains them.
+  - **Quality mode recall** gives you a finished answer more often, instead of raw excerpts.
   - **Exporting** all your chats or memories asks you to confirm first, so a stray tap doesn't start one.
   - **ChatGPT voice chats** now sync with what you and ChatGPT said out loud. Voice-only chats that were saved empty fill in the next time they sync.
   - **Claude Code and Codex chats** show the date of their last message, so an idle chat no longer jumps to the top of your list. Chats already saved with a wrong date correct themselves when they get a new message.
